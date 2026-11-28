@@ -11,7 +11,7 @@ An elections official can run `SGMJ001` periodically and upload a zip file
 of the output to a web server or load it as a table on the county's GIS server.
 
 Under Elections Code §12263, the precinct map is already free on request.
-The staff time involved in processing a data request is likely a net loss,
-so several counties post this data as a free download.
+The staff time involved in processing a street data extract request is likely
+a net loss, so several counties post `SGMJ001` data as a free download.
 
 [Back](./)
