@@ -1,5 +1,5 @@
 // Builds the site into _site/: the static files as they are, each pages/*.md through pages/template.html into _site/tools/
-// (pages/index.md is /tools/), and a redirect at each page's old addresses (/precincts and /data/precincts).
+// (pages/index.md is /tools/, pages/about.md is /about), and a redirect at each page's old addresses (/precincts and /data/precincts).
 import { cpSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import MarkdownIt from "markdown-it";
 
@@ -47,6 +47,10 @@ mkdirSync(`${OUT}/tools`);
 mkdirSync(`${OUT}/data`);
 for (const name of readdirSync("pages").filter((n) => n.endsWith(".md"))) {
   const slug = name.replace(/\.md$/, "");
+  if (slug === "about") {
+    writeFileSync(`${OUT}/about.html`, page(readFileSync(`pages/${name}`, "utf8")));
+    continue;
+  }
   const to = slug === "index" ? "/tools/" : `/tools/${slug}`;
   writeFileSync(`${OUT}/tools/${slug}.html`, page(readFileSync(`pages/${name}`, "utf8")));
   writeFileSync(`${OUT}/data/${slug}.html`, redirect(to));
