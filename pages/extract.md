@@ -7,7 +7,8 @@ uses these columns: `HouseNumLo`, `HouseNumHi`, `PreDir`, `StreetName`, `StreetS
 
 [Street ranges](ranges) can be built from public GIS data, such as parcels or address points placed on the precinct
 map, and for most counties, they already are. An address tied to a parcel number (APN) is public record, not personal
-information. Importing the street data extract simply brings a lookup from about 99.9% to 100%.
+information. Importing the street data extract simply brings a lookup from about 99.9% to 100%, answering what public
+data misses: a brand-new home, or a street where the precinct line cuts between neighbors.
 
 ## Sharing street data
 
