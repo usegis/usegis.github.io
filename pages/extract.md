@@ -2,16 +2,16 @@
 
 Every California elections office can run one report that matches each address with its precinct:
 the street data extract, report `SGMJ001` in most counties' election systems, also called the street index,
-street guide or street file. For each address, it contains house number, street, zipcode and precinct.
-No information about specific voters is included.
+street guide or street file. No information about specific voters is included. An address-to-precinct lookup
+uses these columns: `HouseNumLo`, `HouseNumHi`, `PreDir`, `StreetName`, `StreetSuffix`, `PostDir`, `Zip` and `PrecinctID`.
 
-## Sharing this data
+[Street ranges](ranges) can be built from public GIS data, such as parcels or address points placed on the precinct
+map, and for most counties, they already are. An address tied to a parcel number (APN) is public record, not personal
+information. Importing the street data extract simply brings a lookup from about 99.9% to 100%.
 
-An elections official can run `SGMJ001` periodically and upload a zip file
-of the output to a web server or load it as a table on the county's GIS server.
+## Sharing street data
 
-Under Elections Code §12263, the precinct map is already free on request.
 The staff time involved in processing a street data extract request is likely
-a net loss, so several counties post `SGMJ001` data as a free download.
+a net loss, so several counties already post street data as a free download.
 
 [Back](./)
