@@ -33,9 +33,8 @@ the site itself.
   `pages/template.html` (root-relative paths) and leaves a redirect at each old address (/precincts first, then /data/precincts), keeping any `#level`. Nothing county-specific here (Woodie: specifics go in the GitHub docs).
   Linked as "tools" in the home page footer (2026-11-24).
 - `pages/about.md` (2026-11-28): /about, not under /tools/ (`bin/build.mjs` special-cases it), for a board of
-  supervisors or anyone checking who's behind UseGIS: what it does, why (Woodie's question), and a short bio linking
-  netpress.com/about, the one link outside UseGIS's own projects. Never johnwoodell.org (a campaign site) or vendor
-  names like PDI. Linked as "about" in the home page and page footers.
+  supervisors or anyone checking who's behind UseGIS: why (political noise, yet no easy way to find your own
+  precinct) and what it does. No bio since 2026-11-28. Never johnwoodell.org (a campaign site) or vendor names like PDI. Linked as "about" in the home page and page footers.
 - `privacy.html`: no cookies or analytics; GitHub Pages may log requests. It covers this site only (Woodie,
   2026-11-21: keep focus on the site, not other sites).
 - `usegis.svg`: Woodie's logo (layered map sheets over "UseGIS"). Since 2026-11-21 the sheets are open outlines,
