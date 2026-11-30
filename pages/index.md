@@ -21,7 +21,8 @@ Street ranges are only as good as the county data behind them. The [precinct sha
 precinct's lines are and how current they are, and the [address data](addresses) says which house numbers are where.
 Best of all is the elections office's own [street data extract](extract): each address with its precinct. GIS can
 also add each address's precinct to the address layer it already publishes, as [attributed addresses](attributed).
-The closer both are to the county's own records, the more voters get the right answer.
+The closer both are to the county's own records, the more voters get the right answer. [Keeping it current](updates) covers
+when each needs updating.
 
 ## Why publish it
 
