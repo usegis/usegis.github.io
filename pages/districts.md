@@ -38,20 +38,29 @@ Publisher: GIS
 
 ## The result
 
-The result is one small file for the county: the districts, named once, and each precinct's list of them.
+The result is one small file for the county: the districts, named once, and each precinct's list of them. Here is
+part of San Mateo County's, for precinct 44013:
 
 ```
 {
   "names": {
-    "D1": ["United States Congress", "7th Congressional District"],
-    "D4": ["Supervisorial district", "1st Supervisorial District"]
+    "CD-16": ["United States Congress", "16th Congressional District"],
+    "CO-4": ["Supervisorial district", "4th Supervisorial District"],
+    "CY-MEN-3": ["City", "Menlo Park City Council District 3"],
+    "ES-MEN": ["School districts", "Menlo Park City School District"],
+    "FR-MNL": ["Special districts", "Menlo Park Fire Protection District"]
   },
   "precincts": {
-    "1037501": ["D1", "D4"]
+    "4144013": ["CD-16", "CO-4", "CY-MEN-3", "ES-MEN", "FR-MNL"]
   }
 }
 ```
 
 With the [address data](addresses), a lookup can answer any address with its precinct and every district it votes in.
+
+## Why publish it
+
+Only the county knows which school, fire and water districts each precinct is in. One file after each redraw lets any
+lookup show every district an address votes in, the same way the county does.
 
 [Back](./)

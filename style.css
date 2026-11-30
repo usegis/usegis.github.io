@@ -221,3 +221,24 @@
     font: 13px/1.5 ui-monospace, Menlo, monospace;
     overflow-x: auto;
   }
+
+  /* Example rows on the reference pages; scrolls sideways on a phone. */
+  .page table {
+    display: block;
+    overflow-x: auto;
+    border-collapse: collapse;
+    font: 13px/1.5 ui-monospace, Menlo, monospace;
+  }
+
+  .page th,
+  .page td {
+    padding: 4px 10px;
+    border: 1px solid var(--border);
+    text-align: left;
+    white-space: nowrap;
+  }
+
+  .page th {
+    background: var(--card);
+    font-weight: 600;
+  }

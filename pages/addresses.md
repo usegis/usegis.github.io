@@ -9,44 +9,59 @@ Address data comes four ways.
 
 ## 1. Street data
 
-The preferred option. The elections office posts its
-[street data extract](extract), `SGMJ001`, a standard report from its election
-system: each address with its house number, street, zipcode and precinct, and no
-voter information. Every address gets the county's own precinct, the most
-accurate answer.
+The preferred option: the elections office's [street data extract](extract), each address with its precinct and no
+voter information.
+
+**Method:** Each address keeps the county's own precinct.
+
+**Result:** The most accurate answer, for every address the election system knows.
 
 Publisher: Elections
 
 ## 2. Address points
 
 Each address point marks one address at its location, with its house number,
-street and zipcode. Each point is placed on the [precinct map](precincts),
-then the points are grouped into street ranges.  The answers are right wherever
-the precinct map is current.
+street and zipcode.
+
+**Method:** Each point is placed on the [precinct map](precincts), then the points are grouped into street ranges.
+
+**Result:** The answers are right wherever the precinct map is current.
 
 Publisher: GIS, Planning, Public Works or 911 addressing
 
 ## 3. Parcels
 
-Each parcel shape comes with its site address. Each parcel's center becomes
-an address point, which is placed on the [precinct map](precincts) and grouped
-into street ranges. The answers are nearly as good as address points,
-but homes with no site address on file are missing.
+Each parcel shape comes with its site address.
+
+**Method:** Each parcel's center becomes an address point, which is placed on the [precinct map](precincts) and
+grouped into street ranges.
+
+**Result:** The answers are nearly as good as address points, but homes with no site address on file are missing.
 
 Publisher: Assessor, GIS, IT or Public Works
 
 ## 4. Census ranges
 
 Census TIGER gives ranges of possible house numbers on each side of each block.
-Each side is placed on the precinct map. The ranges work in towns but are often
-missing or wrong for rural addresses.
+
+**Method:** Each side is placed on the precinct map.
+
+**Result:** The ranges work in towns but are often missing or wrong for rural addresses.
 
 Publisher: Census TIGER (only where a county publishes no addresses)
 
-## The result
+## What a lookup reads
 
-Whatever the source, the result is the same: [street ranges](ranges), one small file for each zipcode. The
-[California Precinct Lookup](https://lookup.usegis.org/) and the
-[precinct-lookup](https://www.npmjs.com/package/precinct-lookup) library both read them.
+Only the address and its location. An address point or a parcel's site address needs no more than this:
+
+| APN | SITUS_ADDR | SITUS_CITY | ZIPCODE |
+|---|---|---|---|
+| 062390600 | 601-701 Laurel St | Menlo Park | 94025 |
+
+## Why publish it
+
+Most counties already keep parcels or address points for their own work, and sharing them as a public layer is often
+just a setting. With the county's own addresses, a lookup no longer guesses from Census ranges, and no one has to
+scrape a map viewer or reach for confidential voter data.
 
 [Back](./)
