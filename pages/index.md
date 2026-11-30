@@ -2,7 +2,7 @@
 
 With all required information available as public data, an address-to-precinct lookup is easy and advantageous with
 [street ranges](ranges). It needs no database, server or geocoder. Only static files need to be published, and a typed
-address never leaves the browser. The [sample Lookup app](https://lookup.usegis.org/) and the associated
+address never leaves the browser. The [sample app](https://lookup.usegis.org/) and the associated
 [open source library](https://www.npmjs.com/package/precinct-lookup) both read them.
 
 ## From an address to its districts

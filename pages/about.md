@@ -8,6 +8,6 @@ the work to implement a solution, county by county, from public data.
 UseGIS helps California counties publish the public data that lets anyone
 find their precinct and districts from an address: precinct maps,
 address data and the elections office's street data extract. The
-[sample Lookup app](https://lookup.usegis.org/) and the
+[sample app](https://lookup.usegis.org/) and the
 [open source library](https://www.npmjs.com/package/precinct-lookup)
 show what that data makes possible, in all 58 counties.

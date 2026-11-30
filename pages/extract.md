@@ -7,9 +7,10 @@ uses these columns: `HouseNumLo`, `HouseNumHi`, `PreDir`, `StreetName`, `StreetS
 
 A row for 701 Laurel St, Menlo Park, would read:
 
-| HouseNumLo | HouseNumHi | PreDir | StreetName | StreetSuffix | PostDir | Zip | PrecinctID |
-|---|---|---|---|---|---|---|---|
-| 701 | 701 | | LAUREL | ST | | 94025 | 44013 |
+```
+HouseNumLo,HouseNumHi,StreetName,StreetSuffix,Zip,PrecinctID
+701,701,LAUREL,ST,94025,44013
+```
 
 [Street ranges](ranges) can be built from public GIS data, such as parcels or address points placed on the precinct
 map, and for most counties, they already are. An address tied to a parcel number (APN) is public record, not personal
