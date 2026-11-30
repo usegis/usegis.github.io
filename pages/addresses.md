@@ -25,7 +25,8 @@ street and zipcode.
 
 **Method:** Each point is placed on the [precinct map](precincts), then the points are grouped into street ranges.
 
-**Result:** The answers are right wherever the precinct map is current.
+**Result:** The answers are right wherever the precinct map is current. With a precinct column on each point, they
+are the county's own: see [attributed addresses](attributed).
 
 Publisher: GIS, Planning, Public Works or 911 addressing
 
