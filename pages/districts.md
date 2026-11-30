@@ -51,7 +51,7 @@ part of San Mateo County's, for precinct 44013:
     "FR-MNL": ["Special districts", "Menlo Park Fire Protection District"]
   },
   "precincts": {
-    "4144013": ["CD-16", "CO-4", "CY-MEN-3", "ES-MEN", "FR-MNL"]
+    "44013": ["CD-16", "CO-4", "CY-MEN-3", "ES-MEN", "FR-MNL"]
   }
 }
 ```
