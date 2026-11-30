@@ -3,9 +3,7 @@
 Every California elections office can run one report that matches each address with its precinct:
 the street data extract, report `SGMJ001` in most counties' election systems, also called the street index,
 street guide or street file. No information about specific voters is included. An address-to-precinct lookup
-uses these columns: `HouseNumLo`, `HouseNumHi`, `PreDir`, `StreetName`, `StreetSuffix`, `PostDir`, `Zip` and `PrecinctID`.
-
-A row for 701 Laurel St, Menlo Park, would read:
+uses these columns: `HouseNumLo`, `HouseNumHi`, `PreDir`, `StreetName`, `StreetSuffix`, `PostDir`, `Zip` and `PrecinctID`, for example:
 
 ```
 HouseNumLo,HouseNumHi,StreetName,StreetSuffix,Zip,PrecinctID
