@@ -26,5 +26,5 @@ The closer both are to the county's own records, the more voters get the right a
 
 Publishing once is less work than sending the same file to each requester after every redraw. A precinct map already
 becomes public through the Statewide Database, just months late; posting the current one is only being early. Public
-layers mean no one has to scrape a county's map viewer or reach for confidential voter data. And with those in place, a
-county can easily publish its own address-to-district page.
+layers mean no one has to scrape a county's map viewer or reach for confidential voter data. And with street data, a
+county can run accurate tools for its own residents, adding its own [district list](districts) if it likes.

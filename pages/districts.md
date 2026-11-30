@@ -2,7 +2,7 @@
 
 A precinct lookup can tell a voter more than a precinct number: which districts that precinct is in, from Congress
 down to school, fire and water. Only the county knows the local ones. A district list ties each precinct to its
-districts, using the same precinct numbers as the [precinct map](precincts). Counties keep it three ways, best first.
+districts, using the same precinct numbers as the [precinct map](precincts). A county can make one three ways, best first.
 
 ## 1. District-by-precinct file
 
@@ -58,9 +58,9 @@ part of San Mateo County's, for precinct 44013:
 
 With the [address data](addresses), a lookup can answer any address with its precinct and every district it votes in.
 
-## Why publish it
+## For the county's own page
 
-Only the county knows which school, fire and water districts each precinct is in. One file after each redraw lets any
-lookup show every district an address votes in, the same way the county does.
+A precinct lookup doesn't need a district list. It's for a county running its own lookup, which can add one to show
+its residents every district they vote in, from its own records.
 
 [Back](./)

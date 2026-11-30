@@ -54,6 +54,12 @@ DNS at Network Solutions: A `@` 185.199.108.153, .109, .110 and .111; CNAME `www
 www to usegis.org); CNAME `lookup` usegis.github.io for the lookup's repo. usegis.org is verified for Pages in the
 `usegis` org.
 
+## The ask
+
+The ask is current precinct shapes and a way to match each address to a precinct (street data best), so anyone can
+build on them. District lists stay out of it (Woodie, 2026-11-29): the districts page is for a county running its own
+lookup, never something we ask a county to publish.
+
 ## Copy
 
 Fewest words that stay accurate; follow Woodie's wording. The page stays about UseGIS: links only to its own projects (the
