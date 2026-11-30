@@ -20,7 +20,7 @@ that a precinct line cuts through.
 ## Sharing street data
 
 The staff time involved in processing a street data extract request is likely
-a net loss, so several counties already post street data as a free download. Running the report after each redraw
+a net loss, so Monterey and San Francisco post street data as a free download. Running the report after each redraw
 and posting the file answers every request at once.
 
 [Back](./)
