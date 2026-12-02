@@ -36,7 +36,9 @@ answer.
 
 The [address data](addresses) is placed on the [precinct map](precincts). House numbers next to each other on the same
 side of a street, in the same precinct, become one run. Where the county has no address for a stretch, Census TIGER's
-ranges fill in. Street names are written one way everywhere (`LAUREL ST`, never `Laurel Street`), and the lookup reads
+ranges fill in. Census's ranges aren't perfect: on a short court in Menlo Park numbered 100 to 499, Census also lists
+1900 to 1998 on one side. No home has those numbers, so no one entering a real address gets a wrong answer; a range only
+matters where someone lives. Street names are written one way everywhere (`LAUREL ST`, never `Laurel Street`), and the lookup reads
 a typed address the same way.
 
 ## Outlines
