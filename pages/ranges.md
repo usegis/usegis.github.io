@@ -29,8 +29,8 @@ includes 701 on the odd side, 401 to 999. The answer is precinct 44013 (the firs
 folder).
 
 A run covers every house number that could be on that stretch, not only the ones there today: there may be no 401 or
-999 on Laurel St, and that doesn't matter. The ranges map what's possible, so a home built tomorrow already has the
-right precinct.
+999 on Laurel St, and that doesn't matter. The ranges map what's possible, so a home built tomorrow already gets an
+answer.
 
 ## How they're made
 
