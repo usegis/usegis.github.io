@@ -19,11 +19,10 @@ that a precinct line cuts through.
 
 ## How a lookup uses it
 
-The extract doesn't replace the street ranges built from public GIS data; it checks them. Each address in the
-extract keeps the county's own precinct, and the public ranges fill in everything around it. Where the two agree,
-which is nearly everywhere, the published ranges are the same with or without the extract. The extract changes an
-answer only where public data put a home in the wrong precinct or missed it, so every residential address the county
-knows gets the county's own precinct.
+The extract is a check, not a source. The street ranges come from public data: Census address ranges and the
+county's own parcels or address points. In most places they look exactly as they would without the extract. What the
+extract adds is a guarantee: no address on the county's list gets the wrong precinct. Where public data puts a home
+on the wrong side of a precinct line, or misses it, the county's precinct wins.
 
 ## Sharing accurate data
 
