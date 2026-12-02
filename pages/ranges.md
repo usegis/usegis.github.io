@@ -28,6 +28,10 @@ To look up 701 Laurel St in 94025: open `counties/41/streets/94025.json`, find `
 includes 701 on the odd side, 401 to 999. The answer is precinct 44013 (the first two digits, 41, are the county's
 folder).
 
+A run covers every house number that could be on that stretch, not only the ones there today: there may be no 401 or
+999 on Laurel St, and that doesn't matter. The ranges map what's possible, so a home built tomorrow already has the
+right precinct.
+
 ## How they're made
 
 The [address data](addresses) is placed on the [precinct map](precincts). House numbers next to each other on the same
