@@ -24,6 +24,15 @@ also add each address's precinct to the address layer it already publishes, as [
 The closer both are to the county's own records, the more voters get the right answer. [Keeping it current](updates) covers
 when each needs updating.
 
+## Where UseGIS can help
+
+A county's precinct map reaches the Statewide Database after every election, but a county may not know what's been
+published from it, or how that compares with its own records. UseGIS can be the bridge. We gather what's already
+public about a county, the Statewide Database's precinct map, Census street ranges and the county's own parcels or
+address points, and hand back a starting point: a precinct map on the county's own lines or parcels, each piece
+marked with where it came from, and a short list of the few places to check. The county corrects what it knows, and
+the result is the county's to publish. Even an office without GIS staff can review a short list.
+
 ## Why publish it
 
 Publishing once is less work than sending the same file to each requester after every redraw. A precinct map already
