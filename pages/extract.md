@@ -17,6 +17,14 @@ information. Importing the street data extract simply brings a lookup from about
 GIS data misses: a brand-new home, a street where the precinct line runs between neighbors, or a large parcel
 that a precinct line cuts through.
 
+## How a lookup uses it
+
+The extract doesn't replace the street ranges built from public GIS data; it checks them. Each address in the
+extract keeps the county's own precinct, and the public ranges fill in everything around it. Where the two agree,
+which is nearly everywhere, the published ranges are the same with or without the extract. The extract changes an
+answer only where public data put a home in the wrong precinct or missed it, so every residential address the county
+knows gets the county's own precinct.
+
 ## Sharing accurate data
 
 The staff time involved in processing a street data extract request is likely
