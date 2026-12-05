@@ -9,11 +9,12 @@ the site itself.
 - `index.html`: the logo, then a card for each project (title and a line of copy
   beside an image; stacked on a phone), then the footer, "© 2026 UseGIS | privacy". Plain HTML and CSS, no build step.
 - `lookup.svg`: the lookup card's image, drawn by `bin/lookup_svg.py` (`python3 bin/lookup_svg.py > lookup.svg`):
-  a P-shaped precinct (P for precinct, from Woodie's sketch: two blocks wide and three deep, every corner on an intersection, the bowl closed by a diagonal across one block) on city blocks in two-point perspective
-  (Woodie, 2026-11-21): the streets along the P's left side and base meet at a square corner, cross streets above the
-  base rise to the right, and side streets lean in toward a point high above the corner, so the base row is widest. A low view from Woodie's sketch: base blocks twice as wide as tall, rows shrinking fast going up.
-  The outline runs down street centerlines and the frame is fitted around the precinct. Perspective, not isometric, keeps it apart
-  from ArcGIS's look. A precise print version from real streets is planned. The npm card shows `npm install precinct-lookup` and `npx precinct-lookup fetch 41` instead of an image (2026-11-21).
+  a P-shaped precinct (P for precinct, from Woodie's sketch: two blocks wide and three deep, every corner on an intersection, the bowl closed by a diagonal across one block) on city blocks in one-point perspective
+  (Woodie's concept, 2026-12-05, replacing the two-point view of 2026-11-21): streets running away meet straight above the P's middle street, so the picture is
+  symmetric; cross streets stay level, and streets widen toward the viewer. A low view: base blocks twice as wide as tall, rows shrinking fast going up.
+  The outline runs down street centerlines. Every block is clipped to the square frame, so nothing is drawn outside the view (Woodie: no clipped extras). Perspective, not isometric, keeps it apart
+  from ArcGIS's look. `bin/favicon_ico.py` draws the lookup's `public/favicon.ico` (48, 32 and 16 px) from this file's
+  precinct alone (`python3 bin/favicon_ico.py lookup.svg ../precinct-lookup/public/favicon.ico`, needs Pillow). A precise print version from real streets is planned. The npm card shows `npm install precinct-lookup` and `npx precinct-lookup fetch 41` instead of an image (2026-11-21).
 - `grid.svg`: the faint background grid, a flat drawing of a floor fading toward a horizon near the top, pinned
   behind the page. It's a still image on purpose: a 3D CSS grid (2026-11-21) made card hovers glitch.
 - `linkedin/banner.png`: the UseGIS LinkedIn cover (1128x191 at 2x), the grid's blue floor fading to a horizon at
