@@ -1,7 +1,7 @@
 """Draws lookup.svg: a precinct on city blocks in perspective. Usage: python3 bin/lookup_svg.py > lookup.svg"""
 
 # Map coordinates are in blocks: u to the right, v away from the viewer, origin where the P's base meets its middle
-# street. Streets running away meet at a vanishing point straight above that street, so the picture is symmetric.
+# street. Streets running away meet at a vanishing point straight above that street; the frame centers the P.
 STREET = 10 / 150    # street width as a share of a block
 DEPTH = 4.2          # how far the viewer stands from the P's base, in blocks
 WIDE = 0.4           # a block's screen width over its screen distance below the vanishing point
@@ -46,7 +46,8 @@ CELLS = [(-1, 0), (-1, 3), (1, 3), (1, 2), (0, 1), (0, 0)]
 SHAPE = [screen(u, v) for u, v in CELLS]
 
 SIDE = FRAME_SIDE * 1000
-X0, Y0 = -SIDE / 2, FRAME_TOP * 1000
+xs = [x for x, _ in SHAPE]
+X0, Y0 = (min(xs) + max(xs) - SIDE) / 2, FRAME_TOP * 1000
 X1, Y1 = X0 + SIDE, Y0 + SIDE
 
 blocks = []
