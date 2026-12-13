@@ -65,3 +65,6 @@ lookup, never something we ask a county to publish.
 
 Fewest words that stay accurate; follow Woodie's wording. The page stays about UseGIS: links only to its own projects (the
 lookup and the npm package).
+
+Images are our own drawings, like `lookup.svg`. Reference artwork for them is kept privately, never in this repo
+(Woodie, 2026-12-13).
