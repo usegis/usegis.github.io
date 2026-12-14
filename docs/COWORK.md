@@ -36,6 +36,11 @@ the site itself.
 - `pages/about.md` (2026-11-28): /about, not under /tools/ (`bin/build.mjs` special-cases it), for a board of
   supervisors or anyone checking who's behind UseGIS: why (political noise, yet no easy way to find your own
   precinct) and what it does. No bio since 2026-11-28. Never johnwoodell.org (a campaign site) or vendor names like PDI. Linked as "about" in the home page and page footers.
+- `reports/` (2026-12-13): finished PDFs at usegis.org/reports/, built in the private ca-lookup repo (its
+  `bin/report.py`) and copied here; nothing generates them in this repo. `pages/reports.md` is the index at /reports/
+  (`bin/build.mjs` special-cases it): one paragraph per report with its link, published date, what it holds and who it's
+  for. File names carry no date, so a regenerated report keeps its address; update the date on the index with it.
+  First: `public-gis-data.pdf`, "Public GIS data from California counties". Not linked from the footers yet.
 - `privacy.html`: no cookies or analytics; GitHub Pages may log requests. It covers this site only (Woodie,
   2026-11-21: keep focus on the site, not other sites).
 - `usegis.svg`: Woodie's logo (layered map sheets over "UseGIS"). Since 2026-11-21 the sheets are open outlines,
