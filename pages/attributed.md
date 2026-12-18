@@ -8,7 +8,7 @@ index:
 
 - **DFM's EIMS:** Street Extract, `SGMJ001`
 - **DIMS:** Street Detail Full, 300.11
-- **Any other system:** a list of addresses or street ranges, each with its precinct
+- **Others:** A list of addresses or street ranges, each with its precinct
 
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial
 join to the current [precinct map](precincts).
