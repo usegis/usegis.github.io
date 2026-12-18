@@ -23,11 +23,11 @@ county's own precinct, before and after each county shared a list:
 
 | County | Before | After |
 | --- | --- | --- |
-| Plumas (19K) | 91.0% | 99.8% |
-| Siskiyou (42K) | 91.9% | 99.8% |
 | Mendocino (88K) | 95.7% | 99.9% |
-| Santa Cruz (259K) | 98.0% | 99.8% |
+| Plumas (19K) | 91.0% | 99.8% |
 | San Mateo (744K) | 97.7% | 100% |
+| Santa Cruz (259K) | 98.0% | 99.8% |
+| Siskiyou (42K) | 91.9% | 99.8% |
 
 After each redraw, the list needs [an update](updates).
 
