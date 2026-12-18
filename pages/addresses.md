@@ -7,15 +7,16 @@ restrictions. A precinct lookup matches house numbers to a precinct
 by turning address data into [street ranges](ranges).
 Address data comes four ways.
 
-## 1. Addresses with precincts
+## 1. Attributed addresses
 
-The preferred option: the elections office's [street guide](extract), which matches each address with its precinct.
+The preferred option: each site address with its precinct, from Elections or GIS. See
+[attributed addresses](attributed).
 
 **Method:** Each address keeps the county's own precinct.
 
 **Result:** The most accurate answer, for every address the election system knows.
 
-Publisher: Elections
+Publisher: Elections, GIS or Planning
 
 ## 2. Address points
 

@@ -1,25 +1,33 @@
 # Attributed addresses
 
-Some counties keep each address's precinct right on the address layer GIS already publishes. Elections doesn't run a
-report or answer requests: GIS adds one column, and every lookup reads the county's own precinct for each address.
+An attributed address is a site address with its precinct, so a lookup can give the county's own answer. Either office
+can provide them.
 
-The address layer the county already has, with one more column:
+## From Elections
+
+Run the election system's street guide, also called the street data extract, street file or street detail:
+
+- DFM (EIMS): Street Extract, `SGMJ001`
+- DIMS: Street Detail Full, 300.11
+
+On any other system, extract a list of addresses or street ranges, each with its precinct.
+
+## From GIS or Planning
+
+Add a precinct column to the address layer the county already publishes, filled in with a spatial join to the current
+[precinct map](precincts).
+
+## File format
+
+A live layer or any file works, and a CSV, text or Excel export is ideal. A lookup uses the site address, zipcode and
+precinct, under any column names:
 
 ```
-APN,SITUS_ADDR,ZIPCODE,PRECINCT_ID
-062390600,601-701 Laurel St,94025,44013
+SITUS_ADDR,ZIPCODE,PRECINCT_ID
+701 Laurel St,94025,44013
 ```
 
-## Use existing GIS systems
-
-GIS places each address on the current [precinct map](precincts) and writes its precinct into the new column, a
-spatial join most GIS systems do in one step. After each redraw, Elections sends GIS the new precinct map, and GIS runs
-the join again. Where an address lands in the wrong precinct, such as a parcel a precinct line cuts through, Elections
-can correct it on the layer.
-
-## Sharing accurate data
-
-Elections hands the work to GIS, which already keeps the layer. Nothing comes from the election system or the voter
-file. Every lookup, the county's own included, gives the county's answer, and no one has to ask for a file. [Keeping it current](updates) covers when to run the join again.
+The address can be in one column or several. One row for each address and one row for each street range work equally
+well. [Keeping it current](updates) covers what to do after each redraw.
 
 [Back](./)

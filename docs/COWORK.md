@@ -25,9 +25,10 @@ the site itself.
 - `pages/` (2026-11-23): reference pages for county Elections and GIS staff, under usegis.org/tools/ (Woodie, 2026-11-24: `tools`,
   not `data`). `index.md` is /tools/ ("Lookup tools"); `precincts.md` ("Precinct shapefiles"),
   `addresses.md` ("Address data"), `districts.md` ("District lists") and `ranges.md` ("Street ranges", the file format)
-  are /tools/precincts and so on. `extract.md` ("Street guide", renamed from "Street data extract" 2026-12-18, still at /tools/extract) is the one-page ask of Elections:
-  which report to run and what to send. It says what a lookup uses, never what it doesn't; the
-  addresses page keeps its Addresses with precincts level short and links there. `attributed.md` ("Attributed addresses", 2026-11-29) is the GIS-side alternative: GIS adds each address's precinct to the address layer it already publishes, so Elections can hand the work off; the extract page stays a plain ask of Elections. `updates.md` ("Keeping it current", 2026-11-29) holds how each source stays current and which counties use each, so the extract and attributed pages link to it instead of repeating it. Written in plain Markdown so anyone can edit them. Conventions: `## 1. Live layer` is a
+  are /tools/precincts and so on. `attributed.md` ("Attributed addresses", merged 2026-12-18 with the old
+  extract/street guide page, whose addresses forward here) is the one ask: site addresses with their precincts, from
+  Elections (the election system's street guide) or from GIS (a precinct column on the address layer). It says what a
+  lookup uses, never what it doesn't, and stays off the benefits. `updates.md` ("Keeping it current", 2026-11-29) holds how each source stays current and which counties use each, so the attributed page links to it instead of repeating it. Written in plain Markdown so anyone can edit them. Conventions: `## 1. Live layer` is a
   numbered level with the anchor `#live-layer`, so an email can say "today you have this, we hope you'll consider
   that"; each level has **Method:** and **Result:**, then a paragraph starting `Publisher: `, the small line naming the office that publishes the data (label shown; the older `Who: `/`Source: ` drop it) (Woodie, 2026-11-26); a last line `[Back](./)` returns to
   the /tools/ index (`See also: ` still works for other pages); other `##` headings are notes. `bin/build.mjs` (markdown-it) renders them through
