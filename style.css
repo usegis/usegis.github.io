@@ -249,4 +249,6 @@
     body { padding: 0; font-size: 15px; }
     body::before, footer, .page > p:last-of-type:has(> a[href="./"]:only-child) { display: none; }
     main.page { padding: 0; max-width: none; }
+    .page pre, .page pre code { background: none; color: var(--text); }
+    .page pre { border: 1px solid var(--border); }
   }
