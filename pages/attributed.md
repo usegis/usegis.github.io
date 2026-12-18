@@ -22,8 +22,8 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 precinct map.
 
 The share of addresses that get the county's own precinct, before and after each county shared a list. The improvement is
-greatest in the more rural counties. All five counties
-provide attributed addresses free of charge.
+greatest in the more rural counties. These counties
+and others share attributed addresses free of charge.
 
 | County | Before | After |
 | --- | --- | --- |
