@@ -18,13 +18,16 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**What it adds:** These counties shared a list, and more addresses now get the county's own precinct:
+**What it adds:** The share of addresses that get the county's own precinct, before and after each county shared its
+list:
 
-| County | Population | Public data alone | With the county's list |
+| County | People | Before | After |
 | --- | --- | --- | --- |
 | Plumas | 19K | 91.0% | 99.8% |
 | Siskiyou | 42K | 91.9% | 99.8% |
 | Mendocino | 88K | 95.7% | 99.9% |
+| Santa Cruz | 259K | 98.0% | 99.8% |
+| San Mateo | 744K | 97.7% | 100% |
 
 [Keeping it current](updates) covers what to do after each redraw.
 
