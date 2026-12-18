@@ -1,9 +1,9 @@
 # Attributed addresses
 
 Although there are ways to derive an address-to-precinct mapping, extracting it directly from the county's official
-source is the best option. Either Elections or GIS can provide a list of site addresses, each with its precinct.
+source is the best option. Either the Elections Office or GIS can provide a list of site addresses, each with its precinct.
 
-**Elections:** Run the election system's street guide, also called the street data extract, street file or street index.
+**Elections Office:** Run the election system's street guide, also called the street data extract, street file or street index.
 The report is Street Extract, `SGMJ001`, in DFM's EIMS, and Street Detail Full, 300.11, in DIMS. On any other system,
 extract a list of addresses or street ranges, each with its precinct.
 
