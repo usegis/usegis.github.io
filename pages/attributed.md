@@ -3,9 +3,12 @@
 Although there are ways to derive an address-to-precinct mapping, extracting it directly from the county's official
 source is the best option. Either the Elections Office or GIS can provide a list of site addresses, each with its precinct.
 
-**Elections Office:** Run the election system's street guide, also called the street data extract, street file or street index.
-The report is Street Extract, `SGMJ001`, in DFM's EIMS, and Street Detail Full, 300.11, in DIMS. On any other system,
-extract a list of addresses or street ranges, each with its precinct.
+**Elections Office:** Run the election system's street guide, also called the street data extract, street file or street
+index:
+
+- **DFM's EIMS:** Street Extract, `SGMJ001`
+- **DIMS:** Street Detail Full, 300.11
+- **Any other system:** a list of addresses or street ranges, each with its precinct
 
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial
 join to the current [precinct map](precincts).
@@ -21,9 +24,9 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
 precinct map.
 
-The percentage of addresses that get the county's own precinct, before and after each county provided a list. The
-improvement is greatest in the more rural counties. These counties and others provide attributed addresses free of
-charge, as a download or&nbsp;on&nbsp;request.
+Each percentage is how often a search for a valid address returns the correct precinct, before and after the county
+provided a list. The other searches return no precinct, or the wrong one. The improvement is greatest in the more rural
+counties. These counties and others provide attributed addresses free of charge, as a download or&nbsp;on&nbsp;request.
 
 | County | Before | After |
 | --- | --- | --- |
