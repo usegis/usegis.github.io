@@ -21,7 +21,7 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **What it adds:** The share of addresses that get the county's own precinct, before and after each county shared its
 list:
 
-| County | People | Before | After |
+| County | Population | Before | After |
 | --- | --- | --- | --- |
 | Plumas | 19K | 91.0% | 99.8% |
 | Siskiyou | 42K | 91.9% | 99.8% |
