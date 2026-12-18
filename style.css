@@ -242,3 +242,11 @@
     background: var(--card);
     font-weight: 600;
   }
+
+  /* Printed pages are handouts: no grid, footer or Back link, and the text fills the sheet. */
+  @media print {
+    @page { margin: 0.6in; }
+    body { padding: 0; font-size: 15px; }
+    body::before, footer, .page > p:last-of-type:has(> a[href="./"]:only-child) { display: none; }
+    main.page { padding: 0; max-width: none; }
+  }
