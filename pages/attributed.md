@@ -23,7 +23,7 @@ precinct map.
 
 The percentage of addresses that get the county's own precinct, before and after each county provided a list. The
 improvement is greatest in the more rural counties. These counties and others provide attributed addresses free of
-charge, as a download or on request.
+charge, as a download or&nbsp;on&nbsp;request.
 
 | County | Before | After |
 | --- | --- | --- |
