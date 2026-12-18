@@ -10,7 +10,7 @@ extract a list of addresses or street ranges, each with its precinct.
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial
 join to the current [precinct map](precincts).
 
-**File format:** A live layer or any file works, and a CSV, text or Excel export is ideal. A lookup uses the site
+**Best file format:** A live layer, or a CSV, text or Excel export. Any other file works too. A lookup uses the site
 address, zipcode and precinct, under any column names:
 
 ```
@@ -18,7 +18,8 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**Results:** The share of addresses that get the county's own precinct, before and after each county shared a list:
+**More accuracy:** Sharing attributed addresses improves accuracy greatly. Here is the share of addresses that get the
+county's own precinct, before and after each county shared a list:
 
 | County | Population | Before | After |
 | --- | --- | --- | --- |
