@@ -21,9 +21,9 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
 precinct map.
 
-The share of addresses that get the county's own precinct, before and after each county shared a list. The improvement is
-greatest in the more rural counties. These counties
-and others share attributed addresses free of charge, as a download or on request.
+The percentage of addresses that get the county's own precinct, before and after each county provided a list. The
+improvement is greatest in the more rural counties. These counties and others provide attributed addresses free of
+charge, as a download or on request.
 
 | County | Before | After |
 | --- | --- | --- |
