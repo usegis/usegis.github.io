@@ -243,6 +243,24 @@
     font-weight: 600;
   }
 
+  /* A labeled paragraph right before a table sits to the table's right, and above the table on a phone. */
+  @media (min-width: 521px) {
+    .page p:has(> strong:first-child):has(+ table) {
+      float: right;
+      width: calc(100% - 316px);
+      margin-top: 8px;
+    }
+
+    .page p:has(> strong:first-child) + table {
+      margin-top: 24px;
+    }
+
+    .page p:has(> strong:first-child) + table + p {
+      clear: both;
+      padding-top: 16px;
+    }
+  }
+
   /* Printed pages are handouts: no grid, footer or Back link, and the text fills the sheet. */
   @media print {
     @page { margin: 0.6in; }
