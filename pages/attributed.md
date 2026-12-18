@@ -18,7 +18,8 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**More accuracy:** Sharing attributed addresses improves accuracy.
+**More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
+precinct map.
 
 The share of addresses that get the county's own precinct, before and after each county shared a list. The improvement is
 greatest in the more rural counties.
