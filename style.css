@@ -243,19 +243,15 @@
     font-weight: 600;
   }
 
-  /* A labeled paragraph right before a table sits to the table's right, and above the table on a phone. */
+  /* Text between a labeled paragraph and a table sits to the table's right, and above the table on a phone. */
   @media (min-width: 521px) {
-    .page p:has(> strong:first-child):has(+ table) {
+    .page p:has(> strong:first-child) + p:has(+ table) {
       float: right;
       width: calc(100% - 316px);
-      margin-top: 8px;
+      margin-top: 0;
     }
 
-    .page p:has(> strong:first-child) + table {
-      margin-top: 24px;
-    }
-
-    .page p:has(> strong:first-child) + table + p {
+    .page p:has(> strong:first-child) + p + table + p {
       clear: both;
       padding-top: 16px;
     }
