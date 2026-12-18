@@ -1,7 +1,7 @@
 # Attributed addresses
 
-An attributed address is a site address with its precinct, so a lookup can give the county's own answer. Either office
-can provide them.
+Although there are ways to derive an address-to-precinct mapping, extracting it directly from the county's official
+source is the best option. Either Elections or GIS can provide it, as a list of site addresses, each with its precinct.
 
 ## From Elections
 
