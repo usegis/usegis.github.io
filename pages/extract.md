@@ -17,8 +17,8 @@ just as well.
 
 [Street ranges](ranges) can be built from public GIS data, such as parcels or address points placed on the precinct
 map, and for most counties, they already are. An address tied to a parcel number (APN) is public record, not personal
-information. Public data alone answers nearly every address, but in the counties checked so far it gives the
-county's own precinct for 89 to 97 of every 100. The extract settles the rest: a brand-new home, a street where the
+information. In the counties checked so far, public data alone gives the county's own precinct for 91 to 99 of every
+100 addresses, and most of the rest get no answer rather than a wrong one. The extract settles those: a brand-new home, a street where the
 precinct line runs between neighbors, or a large parcel that a precinct line cuts through.
 
 ## How a lookup uses it
