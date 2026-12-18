@@ -1,10 +1,10 @@
 # Attributed addresses
 
 Although there are ways to derive an address-to-precinct mapping, extracting it directly from the county's official
-source is the best option. Either Elections or GIS can provide it, as a list of site addresses, each with its precinct.
+source is the best option. Either Elections or GIS can provide a list of site addresses, each with its precinct.
 
 **Elections:** Run the election system's street guide, also called the street data extract, street file or street index.
-In DFM's EIMS it's the Street Extract, `SGMJ001`, and in DIMS it's Street Detail Full, 300.11. On any other system,
+The report is Street Extract, `SGMJ001`, in DFM's EIMS, and Street Detail Full, 300.11, in DIMS. On any other system,
 extract a list of addresses or street ranges, each with its precinct.
 
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial
@@ -18,8 +18,7 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**What it adds:** The share of addresses that get the county's own precinct, before and after each county shared its
-list:
+**Results:** The share of addresses that get the county's own precinct, before and after each county shared a list:
 
 | County | Population | Before | After |
 | --- | --- | --- | --- |
@@ -29,6 +28,6 @@ list:
 | Santa Cruz | 259K | 98.0% | 99.8% |
 | San Mateo | 744K | 97.7% | 100% |
 
-[Keeping it current](updates) covers what to do after each redraw.
+After each redraw, the list needs [an update](updates).
 
 [Back](./)
