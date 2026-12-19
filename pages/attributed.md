@@ -33,13 +33,13 @@ points.
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.85% | 100% |
+| Monterey (434K) | 97.38% | 99.99% |
 | Santa Cruz (259K) | 98.20% | 100% |
 | El Dorado (192K) | 97.34% | 100% |
 | Mendocino (88K) | 95.71% | 99.87% |
+| Tehama (65K) | 97.60% | 99.84% |
 | Siskiyou (42K) | 91.94% | 99.80% |
 | Plumas (19K) | 90.85% | 100% |
 | Inyo (18K) | 98.11% | 100% |
-
-After each redraw, the list needs [an update](updates).
 
 [Back](./)
