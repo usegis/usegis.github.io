@@ -22,7 +22,7 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 ```
 
 **More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
-precinct map.
+precinct map. These counties and others provide attributed addresses for free.
 
 Each percentage is how often a search for an address in the county's own records returns the correct precinct, before and
 after the county provided a list. The other searches return no precinct, or the wrong one, in cases where the address is
@@ -36,8 +36,7 @@ missing from public data, the precinct map has since changed, or the home is rig
 | Santa Cruz (259K) | 98.02% | 99.76% |
 | Siskiyou (42K) | 91.94% | 99.80% |
 
-The improvement is greatest in the more rural counties. These counties and others provide attributed addresses free of
-charge, as a download or&nbsp;on&nbsp;request.
+The improvement is greatest in the more rural counties.
 
 After each redraw, the list needs [an update](updates).
 
