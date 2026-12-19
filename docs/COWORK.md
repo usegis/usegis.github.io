@@ -28,7 +28,10 @@ the site itself.
   are /tools/precincts and so on. `attributed.md` ("Attributed addresses", merged 2026-12-18 with the old
   extract/street guide page, whose addresses forward here) is the one ask: site addresses with their precincts, from
   Elections (the election system's street guide) or from GIS (a precinct column on the address layer). It says what a
-  lookup uses, never what it doesn't, and stays off the benefits. `updates.md` ("Keeping it current", 2026-11-29) holds how each source stays current and which counties use each, so the attributed page links to it instead of repeating it. Written in plain Markdown so anyone can edit them. Conventions: `## 1. Live layer` is a
+  lookup uses, never what it doesn't. Its table (2026-12-19) compares ten counties before and after their lists; the text names none of them.
+  For later (Woodie, 2026-12-19; leave the page alone for now): improve the intro paragraph. One idea: attributed addresses
+  from a few counties help every county, since they show where a lookup goes wrong, and many of those fixes also improve
+  accuracy where only address points are available. `updates.md` ("Keeping it current", 2026-11-29) holds how each source stays current and which counties use each, linked from the /tools/ index (the attributed page dropped its link 2026-12-19). Written in plain Markdown so anyone can edit them. Conventions: `## 1. Live layer` is a
   numbered level with the anchor `#live-layer`, so an email can say "today you have this, we hope you'll consider
   that"; each level has **Method:** and **Result:**, then a paragraph starting `Publisher: `, the small line naming the office that publishes the data (label shown; the older `Who: `/`Source: ` drop it) (Woodie, 2026-11-26); a last line `[Back](./)` returns to
   the /tools/ index (`See also: ` still works for other pages); other `##` headings are notes. `bin/build.mjs` (markdown-it) renders them through
