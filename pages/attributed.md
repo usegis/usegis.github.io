@@ -32,7 +32,7 @@ differently in two county files.
 | --- | --- | --- |
 | Mendocino (88K) | 95.71% | 99.87% |
 | Plumas (19K) | 91.00% | 99.85% |
-| San Mateo (744K) | 97.67% | 99.99% |
+| San Mateo (744K) | 97.67% | 100% |
 | Santa Cruz (259K) | 98.02% | 99.99% |
 | Siskiyou (42K) | 91.94% | 99.80% |
 
