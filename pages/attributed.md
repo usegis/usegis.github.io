@@ -26,14 +26,14 @@ precinct map. These counties and others provide attributed addresses for free.
 
 Each percentage is how often a search for an address in the county's own records returns the correct precinct, before and
 after the county provided a list. The few searches that still miss are mostly for a street named
-differently in two county files, or for a mobile home park with spaces in two&nbsp;precincts.
+differently in two county files.
 
 | County | Before | After |
 | --- | --- | --- |
 | Mendocino (88K) | 95.71% | 99.87% |
-| Plumas (19K) | 91.00% | 99.84% |
+| Plumas (19K) | 91.00% | 99.85% |
 | San Mateo (744K) | 97.67% | 99.99% |
-| Santa Cruz (259K) | 98.02% | 99.76% |
+| Santa Cruz (259K) | 98.02% | 99.99% |
 | Siskiyou (42K) | 91.94% | 99.80% |
 
 The improvement is greatest in the more rural counties.
