@@ -26,8 +26,8 @@ precinct map. These counties and others provide attributed addresses for free.
 
 Each percentage is how often a search for an address in the county's own records returns the correct precinct, with public
 data alone and then with the county's list. Counties of every size can reach 100%, and the biggest improvements are in rural
-counties. Mendocino and Siskiyou aren't at 100% yet, mostly because some roads have one name in the county's list and
-another in its address points.
+counties. Counties that don't reach 100% yet may have roads with one name in the county's list and another in its address
+points.
 
 | County | Before | After |
 | --- | --- | --- |
