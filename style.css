@@ -265,4 +265,6 @@
     main.page { padding: 0; max-width: none; }
     .page pre, .page pre code { background: none; color: var(--text); }
     .page pre { border: 1px solid var(--border); }
+    .page .logo.small { margin-bottom: 12px; }
+    .page th, .page td { padding: 2px 10px; }
   }
