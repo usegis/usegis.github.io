@@ -26,7 +26,7 @@ precinct map. These counties and others provide attributed addresses for free.
 
 Each percentage is how often a search for an address in the county's own records returns the correct precinct. Before,
 some searches returned no precinct or the wrong one, because the address was missing from public data, the precinct map
-had changed, or the home was right beside a precinct line. A list from the county fixes all three.
+had changed, or the home was right beside a precinct line. A list from the county fixes&nbsp;all&nbsp;three.
 
 | County | Before | After |
 | --- | --- | --- |
