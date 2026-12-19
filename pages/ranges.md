@@ -48,7 +48,7 @@ map. The [district list](districts), one file for the county, adds the districts
 
 ## Small enough to copy
 
-Every street range in California is about 1.6 million runs in 2,059 zipcode files, about 12 MB compressed. A county's
+Every street range in California is about 1.6 million runs in 2,065 zipcode files, about 12 MB compressed. A county's
 files can sit on its own website, next to its own lookup page, with no server to run.
 
 [Back](./)
