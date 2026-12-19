@@ -24,9 +24,9 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
 precinct map. These counties and others provide attributed addresses for free.
 
-Each percentage is how often a search for an address in the county's own records returns the correct precinct, before and
-after the county provided a list. The other searches return no precinct, or the wrong one, in cases where the address is
-missing from public data, the precinct map has since changed, or the home is right beside a precinct line.
+Each percentage is how often a search for an address in the county's own records returns the correct precinct. Before,
+some searches returned no precinct or the wrong one, because the address was missing from public data, the precinct map
+had changed, or the home was right beside a precinct line. A list from the county fixes all three.
 
 | County | Before | After |
 | --- | --- | --- |
