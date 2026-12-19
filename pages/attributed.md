@@ -25,8 +25,8 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 precinct map. These counties and others provide attributed addresses for free.
 
 Each percentage is how often a search for an address in the county's own records returns the correct precinct, before and
-after the county provided a list. The few searches that still miss are mostly for a street spelled two ways in county
-records, or for one address split between two&nbsp;precincts.
+after the county provided a list. The few searches that still miss are mostly for a street named
+differently in two county files, or for a mobile home park with spaces in two&nbsp;precincts.
 
 | County | Before | After |
 | --- | --- | --- |
