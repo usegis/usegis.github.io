@@ -22,18 +22,18 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 ```
 
 **Improved accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
-precinct map.
+precinct map. This table shows the difference attributed addresses make in counties that provide them.
 
-Several counties provide attributed addresses at no charge. Each percentage is how often a search for an address in the
-county's own records returns the correct precinct, first with parcels or address points alone and then with the county's
-attributed list. The biggest improvements are in rural counties. Counties that don't reach 100% even with attributed
-addresses may have roads with one name in the county's list and another in its address points.
+Each percentage is how often a search for an address in the county's own records returns the correct precinct: first with
+parcels or address points alone, then with the county's attributed list. The biggest improvements are in rural counties.
+Counties that don't reach 100% even with attributed addresses may have roads with one name in the county's list and
+another in its address points.
 
 | County | Before | After |
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.85% | 100% |
-| Monterey (434K) | 97.38% | 99.99% |
+| Monterey (434K) | 97.38% | 100% |
 | Santa Cruz (259K) | 98.20% | 100% |
 | El Dorado (192K) | 97.34% | 100% |
 | Mendocino (88K) | 95.71% | 99.87% |
