@@ -24,19 +24,21 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
 precinct map. These counties and others provide attributed addresses for free.
 
-Each percentage is how often a search for an address in the county's own records returns the correct precinct, before and
-after the county provided a list. The few searches that still miss are mostly for a street named
-differently in two county files.
+Each percentage is how often a search for an address in the county's own records returns the correct precinct, with public
+data alone and then with the county's list. Counties of every size can reach 100%, and the biggest improvements are in rural
+counties. Mendocino and Siskiyou aren't at 100% yet, mostly because some roads have one name in the county's list and
+another in its address points.
 
 | County | Before | After |
 | --- | --- | --- |
+| San Francisco (826K) | 99.39% | 100% |
+| San Mateo (744K) | 97.85% | 100% |
+| Santa Cruz (259K) | 98.20% | 100% |
+| El Dorado (192K) | 97.34% | 100% |
 | Mendocino (88K) | 95.71% | 99.87% |
-| Plumas (19K) | 91.00% | 99.85% |
-| San Mateo (744K) | 97.67% | 100% |
-| Santa Cruz (259K) | 98.02% | 99.99% |
 | Siskiyou (42K) | 91.94% | 99.80% |
-
-The improvement is greatest in the more rural counties.
+| Plumas (19K) | 90.85% | 100% |
+| Inyo (18K) | 98.11% | 100% |
 
 After each redraw, the list needs [an update](updates).
 

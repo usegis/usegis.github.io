@@ -247,7 +247,7 @@
   @media (min-width: 521px) {
     .page p:has(> strong:first-child) + p:has(+ table) {
       float: right;
-      width: calc(100% - 316px);
+      width: calc(100% - 338px);
       margin-top: 0;
     }
 
