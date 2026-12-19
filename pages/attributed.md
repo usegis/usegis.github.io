@@ -21,13 +21,13 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**More accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
-precinct map. These counties and others provide attributed addresses for free.
+**Improved accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
+precinct map.
 
-Each percentage is how often a search for an address in the county's own records returns the correct precinct, with public
-data alone and then with the county's list. Counties of every size can reach 100%, and the biggest improvements are in rural
-counties. Counties that don't yet reach 100% may have roads with one name in the county's list and another in its address
-points.
+Several counties provide attributed addresses at no charge. Each percentage is how often a search for an address in the
+county's own records returns the correct precinct, first with parcels or address points alone and then with the county's
+attributed list. The biggest improvements are in rural counties. Counties that don't reach 100% even with attributed
+addresses may have roads with one name in the county's list and another in its address points.
 
 | County | Before | After |
 | --- | --- | --- |
