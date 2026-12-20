@@ -38,7 +38,7 @@ address points.
 | Santa Cruz (259K) | 98.20% | 100% |
 | El Dorado (192K) | 97.34% | 100% |
 | Mendocino (88K) | 95.71% | 99.87% |
-| Tehama (65K) | 97.60% | 99.84% |
+| Tehama (65K) | 97.71% | 99.98% |
 | Siskiyou (42K) | 91.94% | 99.80% |
 | Plumas (19K) | 90.85% | 100% |
 | Inyo (18K) | 98.11% | 100% |
