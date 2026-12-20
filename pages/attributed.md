@@ -40,7 +40,7 @@ or suite numbers/letters.
 | El Dorado (192K) | 97.35% | 100% |
 | Mendocino (88K) | 95.79% | 99.88% |
 | Tehama (65K) | 97.73% | 99.98% |
-| Siskiyou (42K) | 91.94% | 99.77% |
+| Siskiyou (42K) | 91.94% | 99.81% |
 | Plumas (19K) | 90.87% | 100% |
 | Inyo (18K) | 98.12% | 100% |
 
