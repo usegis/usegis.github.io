@@ -29,7 +29,7 @@ Each percentage is how often a search for an address on the county's list return
 parcels or address points alone, then with the list itself. The biggest improvements are in rural counties. Counties
 that don't reach 100% even with attributed addresses may have roads with one name in the county's list and another in its
 address points. They may also have entries without a full address, missing or mistyped zip codes, or house numbers with a
-misplaced letter and no Apt or Suite prefix.
+malformed Apt or Suite prefix.
 
 | County | Before | After |
 | --- | --- | --- |
