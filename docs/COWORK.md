@@ -75,5 +75,9 @@ lookup, never something we ask a county to publish.
 Fewest words that stay accurate; follow Woodie's wording. The page stays about UseGIS: links only to its own projects (the
 lookup and the npm package).
 
+Pages state facts that explain each piece of the puzzle: "A precinct lookup uses...", "A precinct map is a set of
+shapes...", not "we" or "I" (Woodie, 2026-12-19). Use "we" or "our" only when UseGIS itself needs, wants or does something,
+as on `attributed` ("Our precinct lookup uses..."), `about` and the home page, where avoiding it would be more confusing.
+
 Images are our own drawings, like `lookup.svg`. Reference artwork for them is kept privately, never in this repo
 (Woodie, 2026-12-13).
