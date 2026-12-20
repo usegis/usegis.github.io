@@ -1,7 +1,8 @@
 # Attributed addresses
 
-Although there are ways to derive an address-to-precinct mapping, extracting it directly from the county's official
-source is the best option. Either the Elections Office or GIS can provide a list of site addresses, each with its precinct.
+Our precinct lookup uses [street ranges](ranges) generated from a list of addresses, each with its precinct. We can place
+address points or parcels on a precinct map to build that list, but this approach can miss some addresses and put others
+in the wrong precinct. The best source for this list is the county Elections Office or GIS/Planning.
 
 **Elections Office:** Run the election system's street guide, also called the street data extract, street file or street
 index:
@@ -21,13 +22,13 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**Improved accuracy:** The county's own address-to-precinct mapping is more accurate than placing address points on a
-precinct map. This table shows the difference attributed addresses make in counties that provide them.
+**Improved accuracy:** A list of addresses with their precincts is more accurate than placing address points on a precinct
+map. This table shows the difference attributed addresses make in counties that provide them.
 
-Each percentage is how often a search for an address in the county's own records returns the correct precinct: first with
-parcels or address points alone, then with the county's attributed list. The biggest improvements are in rural counties.
-Counties that don't reach 100% even with attributed addresses may have roads with one name in the county's list and
-another in its address points.
+Each percentage is how often a search for an address on the county's list returns the precinct on that list: first with
+parcels or address points alone, then with the list itself. The biggest improvements are in rural counties. Counties
+that don't reach 100% even with attributed addresses may have roads with one name in the county's list and another in its
+address points.
 
 | County | Before | After |
 | --- | --- | --- |
