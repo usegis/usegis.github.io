@@ -15,7 +15,7 @@ index:
 join to the current [precinct map](precincts).
 
 **Best file format:** A live layer, or a CSV, text or Excel export. Any other file works too. A lookup uses the site
-address, zipcode and precinct, under any column names:
+address, zip code and precinct, under any column names:
 
 ```
 SITUS_ADDR,ZIPCODE,PRECINCT_ID
@@ -28,7 +28,8 @@ map. This table shows the difference attributed addresses make in counties that 
 Each percentage is how often a search for an address on the county's list returns the precinct on that list: first with
 parcels or address points alone, then with the list itself. The biggest improvements are in rural counties. Counties
 that don't reach 100% even with attributed addresses may have roads with one name in the county's list and another in its
-address points.
+address points. They may also have entries without a full address, missing or mistyped zip codes, or house numbers with a
+misplaced letter and no Apt or Suite prefix.
 
 | County | Before | After |
 | --- | --- | --- |
