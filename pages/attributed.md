@@ -22,8 +22,8 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**Improved accuracy:** A list of addresses with their precincts is more accurate than placing address points on a precinct
-map. This table shows the difference attributed addresses make in counties that provide them.
+**Improved accuracy:** This table shows the impact attributed addresses can make for a selection of counties, large to
+small, that provide this data at no charge.
 
 Each percentage is how often a search for an address on the county's list returns the precinct on that list: first with
 parcels or address points alone, then with the list itself. The biggest improvements are in rural counties. Counties
@@ -35,6 +35,7 @@ or suite numbers/letters.
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.87% | 100% |
+| Tulare (485K) | 95.40% | 99.99% |
 | Monterey (434K) | 97.41% | 100% |
 | Santa Cruz (259K) | 98.21% | 100% |
 | El Dorado (192K) | 97.35% | 100% |
