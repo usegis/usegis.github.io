@@ -25,19 +25,19 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 **Improved accuracy:** This table shows the impact attributed addresses can make for a selection of counties, large to
 small, that provide this data at no charge.
 
-Each percentage is how often a search for an address on the county's list returns the precinct on that list: first with
-parcels or address points alone, then with the list itself. The biggest improvements are in rural counties. Counties
-that don't reach 100% even with attributed addresses may have roads with one name in the county's list and another in its
-address points. They may also have entries without a full address, missing or mistyped zip codes, or malformed apartment
-or suite numbers/letters.
+Each percentage is how often a search for an address on the county's list returns the precinct on that list: first
+from address points or parcels placed on the precinct map, then from the list itself. Placing points on a map works well
+in town. Rural addresses are harder: a home can sit far back from the road it's numbered on, one road can go by several
+names, and a large parcel's middle can fall in the next precinct. That's where the list helps most. Where a list stops
+just short of 100%, it's usually a road named one way in the list and another in the address points, an entry without a
+full address or zip code, or an apartment or suite number written an unusual way.
 
-| County | Before | After |
+| County | Address points on a map | With the list |
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.87% | 100% |
 | Tulare (485K) | 95.40% | 100% |
 | Monterey (434K) | 97.41% | 100% |
-| Santa Cruz (259K) | 98.21% | 100% |
 | El Dorado (192K) | 97.35% | 100% |
 | Mendocino (88K) | 95.79% | 99.88% |
 | Tehama (65K) | 97.73% | 99.98% |
