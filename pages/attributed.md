@@ -32,7 +32,7 @@ names, and a large parcel's middle can fall in the next precinct. That's where t
 just short of 100%, it's usually a road named one way in the list and another in the address points, an entry without a
 full address or zip code, or an apartment or suite number written an unusual way.
 
-| County | Address points on a map | With the list |
+| County | Before | After |
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.87% | 100% |
