@@ -35,7 +35,7 @@ or suite numbers/letters.
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.87% | 100% |
-| Tulare (485K) | 95.40% | 99.99% |
+| Tulare (485K) | 95.40% | 100% |
 | Monterey (434K) | 97.41% | 100% |
 | Santa Cruz (259K) | 98.21% | 100% |
 | El Dorado (192K) | 97.35% | 100% |
