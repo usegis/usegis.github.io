@@ -42,6 +42,7 @@ full address or zip code, or an apartment or suite number written an unusual way
 | Mendocino (88K) | 95.79% | 99.88% |
 | Tehama (65K) | 97.73% | 99.98% |
 | Siskiyou (42K) | 91.94% | 99.81% |
+| Colusa (22K) | 91.75% | 100% |
 | Plumas (19K) | 90.87% | 100% |
 | Inyo (18K) | 98.12% | 100% |
 
