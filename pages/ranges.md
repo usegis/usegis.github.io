@@ -1,12 +1,9 @@
 # Street ranges
 
-Street ranges turn an address into a precinct with small static files: no database, no server and no geocoder.
-
-## Safe to host
-
-There's no database to break into and no server to maintain, so a county can put the files on the website it already
-has. The lookup runs in the browser. It opens the file for one zipcode and finds the street there, so the address someone
-types never leaves their device.
+Street ranges turn an address into a precinct with small static files: no database, no server and no geocoder. They're
+safe to host, as there is no database to break into and no server to maintain, so a county can put the files on the
+website it already has. The lookup runs in the browser. It opens the file for one zipcode and finds the street there, so
+the address someone types never leaves their device.
 
 ## A simple format
 
