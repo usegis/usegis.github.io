@@ -37,10 +37,9 @@ full address or zip code, or an apartment or suite number written an unusual way
 | San Francisco (826K) | 99.39% | 100% |
 | San Mateo (744K) | 97.87% | 100% |
 | Tulare (485K) | 95.40% | 100% |
-| Monterey (434K) | 97.41% | 100% |
+| Placer (442K) | 97.63% | 100% |
 | El Dorado (192K) | 97.35% | 100% |
 | Mendocino (88K) | 95.79% | 99.88% |
-| Tehama (65K) | 97.73% | 99.98% |
 | Siskiyou (42K) | 91.94% | 99.81% |
 | Colusa (22K) | 91.75% | 100% |
 | Plumas (19K) | 90.87% | 100% |
