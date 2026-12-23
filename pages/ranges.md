@@ -36,7 +36,7 @@ The files stay simple because the [precinct-lookup](https://www.npmjs.com/packag
 work. It reads an address the way people type it, such as `Laurel Street` for `Laurel St`, with a unit number, or with
 the direction before or after the name, and finds the right street. That's why no geocoder is needed.
 
-All of California is about 1.6 million ranges in 2,065 files, about 12 MB compressed.
+All of California is about 1.6 million ranges in about 2,070 files, 12 MB compressed.
 
 ## Where the ranges come from
 
