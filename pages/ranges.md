@@ -1,13 +1,18 @@
 # Street ranges
 
-A precinct lookup doesn't need a database, a server or a geocoder. Everything it needs fits in small static files,
-one for each zipcode, that any web host can serve and any browser can read.
+Street ranges turn an address into a precinct with small static files: no database, no server and no geocoder.
 
-## One file for each zipcode
+## Safe to host
 
-The file lists each street in the zipcode, with runs of house numbers and the precinct they're in. A run covers one side of the
-street, so both ends are odd or both are even. Here is part of `counties/41/streets/94025.json`, where 41 is San Mateo County
-and 94025 the zipcode:
+There's no database to break into and no server to maintain, so a county can put the files on the website it already
+has. The lookup runs in the browser. It opens the file for one zipcode and finds the street there, so the address someone
+types never leaves their device.
+
+## A simple format
+
+Each zipcode has one file. It lists each street, with ranges of house numbers and the precinct they're in. A range covers
+one side of the street, so its numbers are all odd or all even. Here is part of `counties/41/streets/94025.json`, for
+zipcode 94025 in San Mateo County, which is number 41:
 
 ```
 {
@@ -24,31 +29,32 @@ and 94025 the zipcode:
 }
 ```
 
-To look up 701 Laurel St in 94025: open `counties/41/streets/94025.json`, find `LAUREL ST`, and take the run that
-includes 701 on the odd side, 401 to 999. The answer is precinct 44013 (the first two digits, 41, are the county's
-folder).
+To look up 701 Laurel St, find `LAUREL ST` and take the odd range that includes 701, from 401 to 999. The precinct is
+44013, after the county's 41.
 
-A run covers every house number that could be on that stretch, not only the ones there today: there may be no 401 or
-999 on Laurel St, and that doesn't matter. The ranges map what's possible, so a home built tomorrow already gets an
-answer.
+The files stay simple because the [precinct-lookup](https://www.npmjs.com/package/precinct-lookup) library does the extra
+work. It reads an address the way people type it, such as `Laurel Street` for `Laurel St`, with a unit number, or with
+the direction before or after the name, and finds the right street. That's why no geocoder is needed.
 
-## How they're made
+All of California is about 1.6 million ranges in 2,065 files, about 12 MB compressed.
 
-The [address data](addresses) is placed on the [precinct map](precincts). House numbers next to each other on the same
-side of a street, in the same precinct, become one run. Where the county has no address for a stretch, Census TIGER's
-ranges fill in. Census's ranges aren't perfect: on a short court in Menlo Park numbered 100 to 499, Census also lists
-1900 to 1998 on one side. No home has those numbers, so no one entering a real address gets a wrong answer; a range only
-matters where someone lives. Street names are written one way everywhere (`LAUREL ST`, never `Laurel Street`), and the lookup reads
-a typed address the same way.
+## Where the ranges come from
 
-## Outlines
+Census TIGER, which is public, lists the possible house numbers on each block. Those numbers fill out the ranges, so a
+range shows what's possible, not which homes exist: there may be no 401 or 999 on Laurel St. A home built there tomorrow
+already has an answer.
 
-A second small file for each zipcode, `counties/41/shapes/94025.json`, holds the outline of each precinct in it, so the lookup can show the precinct on a
-map. The [district list](districts), one file for the county, adds the districts each precinct is in.
+County data makes the ranges accurate:
 
-## Small enough to copy
+- The [precinct map](precincts) says which precinct each range is in.
+- [Address points](addresses) or a [street extract](attributed) show where along a street the precinct changes, and add
+  streets and numbers that Census is missing.
 
-Every street range in California is about 1.6 million runs in 2,065 zipcode files, about 12 MB compressed. A county's
-files can sit on its own website, next to its own lookup page, with no server to run.
+Only the finished ranges are published, never the street extract a county sends.
+
+## Outlines and districts
+
+A second file for each zipcode, `counties/41/shapes/94025.json`, holds the outline of each precinct, to show it on a map.
+A [district list](districts), one file for the county, adds the districts each precinct is in.
 
 [Back](./)
