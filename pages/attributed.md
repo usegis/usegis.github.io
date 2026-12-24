@@ -30,7 +30,8 @@ from address points or parcels placed on the precinct map, then from the list it
 in town. Rural addresses are harder: a home can sit far back from the road it's numbered on, one road can go by several
 names, and a large parcel's middle can fall in the next precinct. That's where the list helps most. Where a list stops
 just short of 100%, it's usually a road named one way in the list and another in the address points, an entry without a
-full address or zip code, or an apartment or suite number written an unusual way.
+full address or zip code, a zip code mostly in another county, or an apartment or suite number written an unusual way.
+Percentages are rounded to the nearest hundredth.
 
 | County | Before | After |
 | --- | --- | --- |
@@ -41,7 +42,7 @@ full address or zip code, or an apartment or suite number written an unusual way
 | El Dorado (192K) | 97.35% | 100% |
 | Mendocino (88K) | 95.79% | 99.88% |
 | Siskiyou (42K) | 91.98% | 99.84% |
-| Colusa (22K) | 91.75% | 100% |
+| Colusa (22K) | 91.75% | 99.97% |
 | Plumas (19K) | 90.87% | 100% |
 | Inyo (18K) | 98.12% | 100% |
 
