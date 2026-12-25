@@ -1,4 +1,4 @@
-# Attributed addresses
+# Attributed list
 
 Our precinct lookup uses [street ranges](ranges) generated from a list of addresses, each with its precinct. We can place
 address points or parcels on a precinct map to build that list, but that can miss some addresses and put others in the
@@ -24,7 +24,7 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-**Improved accuracy:** Attributed addresses improve a lookup in counties big and small.
+**Improved accuracy:** An attributed list improves a lookup in counties big and small.
 
 Each percentage is how often a search for an address on the county's list returns the precinct on that list: first
 from address points or parcels placed on the precinct map, then from the list itself. Points work well in town. Rural
