@@ -4,8 +4,8 @@ Our precinct lookup uses [street ranges](ranges) that start from public Census d
 a precinct map shows which precinct each range is in, but that can miss some addresses and put others in the wrong
 precinct. An attributed list, each address with its precinct, corrects those.
 
-The list is never republished. It is only used to adjust where a precinct starts or ends along a street, or to add a
-street missing from Census data.
+The attributed list is never republished. It is only used to adjust where a precinct starts or ends along a street, or to
+add a street missing from Census data.
 
 **Elections Office:** Export one report from the election system, a list of addresses or street ranges with their precincts.
 Some counties post this list as a free download, while others send it on request with no fee.
