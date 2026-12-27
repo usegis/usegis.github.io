@@ -8,7 +8,8 @@ The attributed list is never republished. It is only used to adjust where a prec
 add a street missing from Census data.
 
 **Elections Office:** Export one report from the election system, a list of addresses or street ranges with their precincts.
-Some counties post this list as a free download, while others send it on request with no fee.
+Some counties post this list as a free download, while others send it on request with no fee. The UseGIS policy is to
+only use free public data.
 
 - **DFM:** the "Street Extract" report, `SGMJ001`
 - **DIMS:** the "Street Detail Full" report, `300.11`
