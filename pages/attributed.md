@@ -1,8 +1,8 @@
 # Attributed list
 
-Our precinct lookup uses [street ranges](ranges) that start from public Census data. Placing address points or parcels on
-a precinct map shows which precinct each range is in, but that can miss some addresses and put others in the wrong
-precinct. An attributed list, each address with its precinct, corrects those.
+An attributed list is a county's own list of addresses, each with its precinct. Our precinct lookup uses
+[street ranges](ranges) that start from public Census data. Placing [address points or parcels](addresses) on a precinct
+map can miss some addresses and put others in the wrong precinct, and an attributed list corrects those.
 
 The attributed list is never republished. It is only used to adjust where a precinct starts or ends along a street, or to
 add a street missing from Census data.
