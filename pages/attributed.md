@@ -4,14 +4,12 @@ Our precinct lookup uses [street ranges](ranges) generated from a list of addres
 address points or parcels on a precinct map to build that list, but that can miss some addresses and put others in the
 wrong precinct. The best source is the county Elections Office or GIS/Planning.
 
-**Elections Office:** Run the election system's street guide, also called the street data extract, street file or street
-index:
+**Elections Office:** Export from the election system's `street guide`, `street data extract` or `street index` file. Some
+counties post this list as a free download, while others send it on request with no fee. The list is only used to adjust
+where a precinct starts or ends along a street, or add a street missing from Census data.
 
 - **DFM's EIMS:** Street Extract, `SGMJ001`
 - **DIMS:** Street Detail Full, 300.11
-- **Others:** A list of addresses or street ranges, each with its precinct
-
-Some counties post this list as a free download, while others send it on request with no fee.
 
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial
 join to the current [precinct map](precincts).
