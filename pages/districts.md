@@ -1,66 +1,64 @@
-# District lists
+# District list
 
-A precinct lookup can tell a voter more than a precinct number: which districts that precinct is in, from Congress
-down to school, fire and water. Only the county knows the local ones. A district list ties each precinct to its
-districts, using the same precinct numbers as the [precinct map](precincts). A county can make one three ways, best first.
+A district list is a county's own list of precincts, each with the districts it's in, from Congress down to school, fire
+and water. With one, a precinct lookup becomes a "find my district" page: type an address, and see every district it's in
+and who holds each office.
 
-## 1. District-by-precinct file
+This is for a county that wants the page on its own website. A lookup that only finds a precinct doesn't need it. State
+and federal districts are on public maps, but often only the county has the whole list of local ones.
 
-The election system exports each precinct with every district it's in after each redraw. Many county systems already
-produce this file, such as DFM's district precinct file (PDMJ001).
+**Elections Office:** Export one report from the election system, a list of precincts with their districts.
 
-**Method:** The file is read as it is; each district is named once, and each precinct lists its districts.
+- **DFM:** the "District Precinct File" report, `PDMJ001`
+- **DIMS:** the "Precincts Within Districts" report, `200.02`
 
-**Result:** Every district on the ballot comes out exactly as Elections assigns it.
+**GIS or Planning:** Add a column for each kind of district to the [precinct map](precincts) the county already publishes.
+Where each kind of district has its own map, a spatial join can fill in the columns. Check the precincts along the
+edges.
 
-Publisher: Elections
+**Best file format:** A CSV, text or Excel export, or a live layer. A lookup uses the precinct and the district, under any
+column names, with the same precinct numbers as the precinct map:
 
-## 2. Precinct map with district columns
+```
+PRECINCT_ID,DISTRICT
+44013,16th Congressional District
+44013,4th Supervisorial District
+44013,Menlo Park City School District
+```
 
-The precinct map itself has a column for each kind of district: congressional, senate, assembly, supervisor and so on.
+**What a resident sees:** Here are some of the districts for 701 Laurel St, Menlo Park, in San Mateo County's precinct 44013:
 
-**Method:** Each precinct's columns become its list of districts.
+| Office | District |
+| --- | --- |
+| United States Congress | 16th Congressional District |
+| County supervisor | 4th Supervisorial District |
+| City council | Menlo Park City Council District 3 |
+| School district | Menlo Park City School District |
+| Fire district | Menlo Park Fire Protection District |
 
-**Result:** The lists are right for the districts with columns, often only the larger ones.
+**What the county adds:** The name of the person in each office, a link to their official page, and the dates their term
+starts and ends. This part is done by hand. The page shows only who holds each office, never candidates or endorsements.
 
-Publisher: Elections or GIS
+**Keeping it current:** Export the list again when district or precinct lines change, and update the names when new terms
+begin. [Keeping it current](updates) covers the rest.
 
-## 3. District maps
+**Accuracy starts with the address:** The page can only show the right districts if it finds the right precinct, so an
+[attributed list](attributed) comes first.
 
-Each kind of district has its own map, with no list by precinct.
+## For developers
 
-**Method:** Each precinct is laid over the district maps and takes the district that holds it.
-
-**Result:** The answers are right where district lines follow precinct lines, as they usually do; precincts along the
-edges need a check.
-
-Publisher: GIS
-
-## The result
-
-The result is one small file for the county: the districts, named once, and each precinct's list of them. Here is
-part of San Mateo County's, for precinct 44013:
+The list becomes one small file for the county. Each district is named once, and each precinct lists its districts:
 
 ```
 {
   "names": {
     "CD-16": ["United States Congress", "16th Congressional District"],
-    "CO-4": ["Supervisorial district", "4th Supervisorial District"],
-    "CY-MEN-3": ["City", "Menlo Park City Council District 3"],
-    "ES-MEN": ["School districts", "Menlo Park City School District"],
-    "FR-MNL": ["Special districts", "Menlo Park Fire Protection District"]
+    "CO-4": ["Supervisorial district", "4th Supervisorial District"]
   },
   "precincts": {
-    "44013": ["CD-16", "CO-4", "CY-MEN-3", "ES-MEN", "FR-MNL"]
+    "44013": ["CD-16", "CO-4"]
   }
 }
 ```
-
-With the [address data](addresses), a lookup can answer any address with its precinct and every district it votes in.
-
-## For the county's own page
-
-A precinct lookup doesn't need a district list. It's for a county running its own lookup, which can add one to show
-its residents every district they vote in, from its own records.
 
 [Back](./)
