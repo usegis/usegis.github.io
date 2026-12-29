@@ -1,11 +1,7 @@
 # District list
 
-A district list is a county's own list of precincts, each with the districts it's in, from Congress down to school, fire
-and water. With one, a precinct lookup becomes a "find my district" page: type an address, and see every district it's in
-and who holds each office.
-
-This is for a county that wants the page on its own website. A lookup that only finds a precinct doesn't need it. State
-and federal districts are on public maps, but often only the county has the whole list of local ones.
+A district list is the quintessential piece of a county's "find my district" page, where residents enter their address and
+see their representatives.
 
 **Elections Office:** Export one report from the election system, a list of precincts with their districts.
 
