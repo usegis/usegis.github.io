@@ -29,7 +29,7 @@ function page(markdown, address) {
   const html = sections(md.render(markdown))
     .replace(/<p>(Who|Source|Publisher): /g, (m, label) => label === 'Publisher' ? '<p class="who">Publisher: ' : '<p class="who">')
     .replace(/<p>See also: /g, '<p class="next">See also: ')
-    .replace('<p><a href="./">Back</a></p>', '<p class="next"><a href="./">Back</a></p>');
+    .replace('<p><a href="./">back</a></p>', '<p class="back"><a href="./">back</a></p>');
   return template.replace(new RegExp(`<a href="${address}">(\\w+)</a>`), "<strong>$1</strong>")
     .replace("{{title}}", title).replace("{{content}}", html.trimEnd());
 }

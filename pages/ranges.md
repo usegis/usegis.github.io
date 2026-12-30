@@ -85,4 +85,4 @@ An address on a precinct line can appear twice, once for each precinct, and the 
 A second file for each zipcode, `counties/41/shapes/94025.json`, holds the outline of each precinct, to show it on a map.
 A [district list](districts), one file for the county, adds the districts each precinct is in.
 
-[Back](./)
+[back](./)
