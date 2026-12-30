@@ -32,8 +32,10 @@ the site itself.
   are /tools/precincts and so on. `attributed.md` ("Attributed list", renamed from "Attributed addresses" 2026-12-25; merged 2026-12-18 with the old
   extract/street guide page, whose addresses forward here) is the one ask: site addresses with their precincts, from
   Elections (the election system's street guide) or from GIS (a precinct column on the address layer). It says what a
-  lookup uses, never what it doesn't. Its table compares ten counties before and after their lists; the text names none of them. Choosing them (Woodie, 2026-12-21): always the largest and smallest county that sent a list (San Francisco, Inyo), then the biggest gains across a range of sizes, and some that stop short of 100% (Mendocino, Colusa), to show what a list can do without singling out any county's data. The columns are County, Before and After.
-  Woodie rewrote the intro the same day: it says "this list", never "the county's own data", since a county has so much
+  lookup uses, never what it doesn't. Conventional subheads since 2026-12-29, when it no longer had to fit a
+  printed handout. The before-and-after table of counties went too (Woodie): it seemed to highlight where some counties
+  fall short. The page describes the challenges a list solves instead, and names no county.
+  Woodie rewrote the intro 2026-12-21: it says "this list", never "the county's own data", since a county has so much
   data. Not used yet: attributed addresses from a few counties help every county, because they show where a lookup goes
   wrong, and many of those fixes also help where only address points are available. `updates.md` ("Keeping it current", 2026-11-29) holds how each source stays current and which counties use each, linked from the /tools/ index (the attributed page dropped its link 2026-12-19). Written in plain Markdown so anyone can edit them. Conventions: `## 1. Live layer` is a
   numbered level with the anchor `#live-layer`, so an email can say "today you have this, we hope you'll consider
