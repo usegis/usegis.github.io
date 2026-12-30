@@ -7,7 +7,11 @@ the site itself.
 ## Files
 
 - `index.html`: the logo, then a card for each project (title and a line of copy
-  beside an image; stacked on a phone), then the footer, "© 2026 UseGIS | privacy". Plain HTML and CSS, no build step.
+  beside an image; stacked on a phone), then the footer. Plain HTML and CSS, no build step.
+- The footer, "© 2026 UseGIS | about | data | tools | privacy", is written out in `index.html`, `privacy.html`,
+  `pages/template.html`, `usegis/convert` (`public/index.html`) and `usegis/data` (`docs/_layouts/default.html`), so
+  change all five together. The page you're on is bold, not a link (`bin/build.mjs` does that for the template), and
+  every /data page shows "data" that way (2026-12-29).
 - `lookup.svg`: the lookup card's image, drawn by `bin/lookup_svg.py` (`python3 bin/lookup_svg.py > lookup.svg`):
   a P-shaped precinct (P for precinct, from Woodie's sketch: two blocks wide and three deep, every corner on an intersection, the bowl closed by a diagonal across one block) on city blocks in one-point perspective
   (Woodie's concept, 2026-12-05, replacing the two-point view of 2026-11-21): streets running away meet straight above the P's middle street, and the frame is

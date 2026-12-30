@@ -23,13 +23,15 @@ function sections(html) {
   }).join("");
 }
 
-function page(markdown) {
+// The footer shows the page at this address in bold, not as a link.
+function page(markdown, address) {
   const title = markdown.match(/^# (.+)$/m)[1];
   const html = sections(md.render(markdown))
     .replace(/<p>(Who|Source|Publisher): /g, (m, label) => label === 'Publisher' ? '<p class="who">Publisher: ' : '<p class="who">')
     .replace(/<p>See also: /g, '<p class="next">See also: ')
     .replace('<p><a href="./">Back</a></p>', '<p class="next"><a href="./">Back</a></p>');
-  return template.replace("{{title}}", title).replace("{{content}}", html.trimEnd());
+  return template.replace(new RegExp(`<a href="${address}">(\\w+)</a>`), "<strong>$1</strong>")
+    .replace("{{title}}", title).replace("{{content}}", html.trimEnd());
 }
 
 // The old address keeps any #level on the way.
@@ -48,15 +50,15 @@ mkdirSync(`${OUT}/data`);
 for (const name of readdirSync("pages").filter((n) => n.endsWith(".md"))) {
   const slug = name.replace(/\.md$/, "");
   if (slug === "about") {
-    writeFileSync(`${OUT}/about.html`, page(readFileSync(`pages/${name}`, "utf8")));
+    writeFileSync(`${OUT}/about.html`, page(readFileSync(`pages/${name}`, "utf8"), "/about"));
     continue;
   }
   if (slug === "reports") {
-    writeFileSync(`${OUT}/reports/index.html`, page(readFileSync(`pages/${name}`, "utf8")));
+    writeFileSync(`${OUT}/reports/index.html`, page(readFileSync(`pages/${name}`, "utf8"), "/reports/"));
     continue;
   }
   const to = slug === "index" ? "/tools/" : `/tools/${slug}`;
-  writeFileSync(`${OUT}/tools/${slug}.html`, page(readFileSync(`pages/${name}`, "utf8")));
+  writeFileSync(`${OUT}/tools/${slug}.html`, page(readFileSync(`pages/${name}`, "utf8"), to));
   writeFileSync(`${OUT}/data/${slug}.html`, redirect(to));
   if (slug !== "index") writeFileSync(`${OUT}/${slug}.html`, redirect(to));
 }

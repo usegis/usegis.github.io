@@ -11,7 +11,8 @@ add a street missing from Census data.
 Some counties post this list as a free download, while others send it on request with no fee. The UseGIS policy is to
 only use free public data.
 
-- **DFM:** the "Street Extract" report, `SGMJ001`
+- **DFM:** the "Street Extract" report, `SGMJ001`. When the file is too big to email, the [convert page](/convert/)
+  turns the extract into a short list of street ranges. Everything runs on your computer, and nothing is uploaded.
 - **DIMS:** the "Street Detail Full" report, `300.11`
 
 **GIS or Planning:** Add a precinct column to the address layer the county already publishes, filled in with a spatial

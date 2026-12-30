@@ -139,7 +139,8 @@
     color: #888;
   }
 
-  footer a {
+  footer a,
+  .page footer a {
     color: inherit;
   }
 

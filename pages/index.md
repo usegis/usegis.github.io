@@ -23,6 +23,10 @@ Best of all is an [attributed list](attributed), each site address with its prec
 The closer both are to the county's own records, the more voters get the right answer. [Keeping it current](updates) covers
 when each needs updating.
 
+For a county whose attributed list is an SGMJ001 street extract, often too big to email, the
+[convert page](/convert/) turns the extract into a short list of street ranges. Everything runs in the browser, and
+nothing is uploaded.
+
 ## Where UseGIS can help
 
 A county's precinct map reaches the Statewide Database after every election, but a county may not know what's been
