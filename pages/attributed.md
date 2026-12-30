@@ -43,10 +43,10 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 701 Laurel St,94025,44013
 ```
 
-## Files too big to email
+## Simplified format
 
-An `SGMJ001` street extract lists every address in the county, so the file is often too big to email. The
-[convert page](/convert/) turns the extract into a short list of street ranges, usually about 1 MB or less. Everything
-runs on your computer, and nothing is uploaded.
+An `SGMJ001` street extract lists every address in the county, so the file can be big and hard to send for a large
+county. Instead of passing on a handling fee, a county can use the [convert tool](/convert/) to turn the extract into a
+short list of street ranges, usually more than 95% smaller. Everything runs on your computer, and nothing is uploaded.
 
 [Back](./)
