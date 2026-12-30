@@ -38,11 +38,11 @@ Percentages are rounded to the nearest hundredth.
 | --- | --- | --- |
 | San Francisco (826K) | 99.39% | 100% |
 | Tulare (485K) | 95.40% | 100% |
-| El Dorado (192K) | 97.35% | 100% |
 | Mendocino (88K) | 96.04% | 99.88% |
 | Calaveras (47K) | 91.83% | 100% |
 | Amador (42K) | 94.09% | 100% |
 | Siskiyou (42K) | 95.92% | 99.84% |
+| Glenn (28K) | 96.25% | 99.99% |
 | Colusa (22K) | 91.75% | 99.97% |
 | Plumas (19K) | 90.87% | 100% |
 | Modoc (8.4K) | 97.50% | 100% |
