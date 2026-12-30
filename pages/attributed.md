@@ -47,6 +47,7 @@ SITUS_ADDR,ZIPCODE,PRECINCT_ID
 
 An `SGMJ001` street extract lists every address in the county, so the file can be big and hard to send for a large
 county. Instead of passing on a handling fee, a county can use the [convert tool](/convert/) to turn the extract into a
-short list of street ranges, usually more than 95% smaller. Everything runs on your computer, and nothing is uploaded.
+short list of street ranges, as much as one hundred times smaller. Everything runs on your computer, and nothing is
+uploaded.
 
 [Back](./)
