@@ -25,15 +25,16 @@ Export one report from the election system, a list of addresses or street ranges
 - **DFM:** the "Street Extract" report, `SGMJ001`
 - **DIMS:** the "Street Detail Full" report, `300.11`
 
-Some counties post this list as a free download, while others send it on request with no fee. The UseGIS policy is to
-only use free public data.
+Some counties post this list as a free download, while others send it on request with no fee. Fortunately, some counties
+that treat this as a California Public Records Act (CPRA) request don't charge a fee, since it is an existing digital
+report. The UseGIS policy is to only use free public data.
 
 ## From GIS or Planning
 
 Add a precinct column to the address layer the county already publishes, filled in with a spatial join to the current
 [precinct map](precincts).
 
-## File format
+## Preferred format
 
 A live layer is best, or a CSV, text or Excel export. Any other file works too. A lookup uses the site address, zip code
 and precinct, under any column names:
