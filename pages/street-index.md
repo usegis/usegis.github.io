@@ -26,9 +26,9 @@ The Elections Office exports one report from its election system:
 - **DIMS:** the "Street Detail Full" report, `300.11`
 - **ProVista:** each address with its precinct
 
-Some counties post this list as a free download, while others send it on request with no fee. Fortunately, some counties
-that treat this as a California Public Records Act (CPRA) request don't charge a fee, since it is an existing digital
-report. The UseGIS policy is to only use free public data.
+Some counties post this as a free download, while others send it on request with no fee. This is an existing digital
+report, so a county that processes this as a public records request is able to resolve the request without a fee. The
+UseGIS policy is to only use free public data.
 
 ## Preferred format
 
