@@ -25,14 +25,11 @@ The county pages at [/data/](https://usegis.org/data/) come from the [usegis/dat
 2. See it locally. Run `npm ci` once first:
 
    ```bash
-   npm run build
+   npm run server
    ```
 
-   ```bash
-   python3 -m http.server 8000 -d _site
-   ```
-
-   Then open `http://localhost:8000/tools/street-index.html`. Local addresses need the `.html`. Press Control-C to stop.
+   Then open `http://localhost:8000/tools/street-index`. Press Control-C to stop.
+   After another edit, run `npm run build` in a second terminal and reload the page.
 3. Commit it:
 
    ```bash

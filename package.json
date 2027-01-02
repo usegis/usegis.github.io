@@ -3,7 +3,8 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node bin/build.mjs"
+    "build": "node bin/build.mjs",
+    "server": "npm run build && node bin/server.mjs"
   },
   "dependencies": {
     "markdown-it": "14.1.0"
