@@ -31,6 +31,8 @@ street and zipcode.
 column to the layer the county already publishes, filled in with a spatial join to the current
 [precinct map](precincts), and run the join again after each redraw.
 
+![An example table of addresses with a new precinct column, filled in from a precinct map stacked over the address points](/precinct-column.svg)
+
 Publisher: GIS, Planning, Public Works or 911 addressing
 
 ## 3. Parcels

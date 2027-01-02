@@ -256,6 +256,21 @@
     font-weight: 600;
   }
 
+  /* A drawing keeps its white background in dark mode, and scrolls sideways on a phone. */
+  .page p:has(> img) {
+    margin: 16px 0;
+    padding: 14px;
+    border-radius: 8px;
+    background: #fff;
+    overflow-x: auto;
+  }
+
+  .page p > img {
+    display: block;
+    width: 100%;
+    min-width: 560px;
+  }
+
   /* Printed pages are handouts: no grid, footer or Back link, and the text fills the sheet. */
   @media print {
     @page { margin: 0.5in; }
