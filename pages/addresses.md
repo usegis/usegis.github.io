@@ -7,10 +7,10 @@ restrictions. A precinct lookup matches house numbers to a precinct
 by turning address data into [street ranges](ranges).
 Address data comes four ways.
 
-## 1. Street index
+## 1. Master street index
 
 The preferred option: each address or street range with its precinct, from Elections. See
-[street index](street-index).
+[master street index](street-index).
 
 **Method:** Each address keeps the county's own precinct.
 

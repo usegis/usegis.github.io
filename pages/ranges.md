@@ -44,10 +44,10 @@ already has an answer.
 County data makes the ranges accurate:
 
 - The [precinct map](precincts) says which precinct each range is in.
-- [Address points](addresses) or a [street index](street-index) show where along a street the precinct changes, and add
+- [Address points](addresses) or a [master street index](street-index) show where along a street the precinct changes, and add
   streets and numbers that Census is missing.
 
-Only the finished ranges are published, never the street index a county sends.
+Only the finished ranges are published, never the master street index a county sends.
 
 ## From an election system
 
