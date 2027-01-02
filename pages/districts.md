@@ -38,8 +38,8 @@ starts and ends. This part is done by hand. The page shows only who holds each o
 **Keeping it current:** Export the list again when district or precinct lines change, and update the names when new terms
 begin. [Keeping it current](updates) covers the rest.
 
-**Accuracy starts with the address:** The page can only show the right districts if it finds the right precinct, so an
-[attributed list](attributed) comes first.
+**Accuracy starts with the address:** The page can only show the right districts if it finds the right precinct, so a
+[street index](street-index) comes first.
 
 ## For developers
 

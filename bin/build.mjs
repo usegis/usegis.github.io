@@ -63,7 +63,7 @@ for (const name of readdirSync("pages").filter((n) => n.endsWith(".md"))) {
   if (slug !== "index") writeFileSync(`${OUT}/${slug}.html`, redirect(to));
 }
 // Pages merged into another keep their old addresses.
-for (const [from, to] of [["extract", "/tools/attributed"]]) {
+for (const [from, to] of [["extract", "/tools/street-index"], ["attributed", "/tools/street-index"]]) {
   for (const dir of ["tools/", "data/", ""]) writeFileSync(`${OUT}/${dir}${from}.html`, redirect(to));
 }
 console.log(`built ${OUT}/`);

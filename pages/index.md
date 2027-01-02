@@ -19,11 +19,11 @@ Take 701 Laurel St, Menlo Park, in zipcode 94025:
 
 Street ranges are only as good as the county data behind them. The [precinct shapefiles](precincts) say where each
 precinct's lines are and how current they are, and the [address data](addresses) says which house numbers are where.
-Best of all is an [attributed list](attributed), each site address with its precinct, from Elections or GIS.
+Best of all is a [street index](street-index), each address or street range with its precinct, from Elections.
 The closer both are to the county's own records, the more voters get the right answer. [Keeping it current](updates) covers
 when each needs updating.
 
-For a county whose attributed list is an SGMJ001 street extract, often too big to email, the
+For a county whose street index is an SGMJ001 street extract, often too big to email, the
 [convert tool](/convert/) turns the extract into a short list of street ranges. Everything runs in the browser, and
 nothing is uploaded.
 
@@ -40,5 +40,5 @@ the result is the county's to publish. Even an office without GIS staff can revi
 
 Publishing once is less work than sending the same file to each requester after every redraw. A precinct map already
 becomes public through the Statewide Database, just months late; posting the current one is only being early. Public
-layers mean no one has to scrape a county's map viewer or reach for confidential voter data. And with an attributed list, a
+layers mean no one has to scrape a county's map viewer or reach for confidential voter data. And with a street index, a
 county can run accurate tools for its own residents, adding its own [district list](districts) if it likes.

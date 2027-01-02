@@ -7,16 +7,16 @@ restrictions. A precinct lookup matches house numbers to a precinct
 by turning address data into [street ranges](ranges).
 Address data comes four ways.
 
-## 1. Attributed list
+## 1. Street index
 
-The preferred option: each site address with its precinct, from Elections or GIS. See
-[attributed list](attributed).
+The preferred option: each address or street range with its precinct, from Elections. See
+[street index](street-index).
 
 **Method:** Each address keeps the county's own precinct.
 
 **Result:** The most accurate answer, for every address the election system knows.
 
-Publisher: Elections, GIS or Planning
+Publisher: Elections
 
 ## 2. Address points
 
@@ -25,8 +25,11 @@ street and zipcode.
 
 **Method:** Each point is placed on the [precinct map](precincts), then the points are grouped into street ranges.
 
-**Result:** The answers are right wherever the precinct map is current. With a precinct column on each point, they
-are the county's own: see [attributed list](attributed).
+**Result:** The answers are right wherever the precinct map is current.
+
+**With a precinct on each point:** The answers are the county's own, as in Inyo, San Benito and Trinity. Add a precinct
+column to the layer the county already publishes, filled in with a spatial join to the current
+[precinct map](precincts), and run the join again after each redraw.
 
 Publisher: GIS, Planning, Public Works or 911 addressing
 

@@ -29,7 +29,7 @@ the site itself.
 - `pages/` (2026-11-23): reference pages for county Elections and GIS staff, under usegis.org/tools/ (Woodie, 2026-11-24: `tools`,
   not `data`). `index.md` is /tools/ ("Lookup tools"); `precincts.md` ("Precinct shapefiles"),
   `addresses.md` ("Address data"), `districts.md` ("District lists") and `ranges.md` ("Street ranges", the file format)
-  are /tools/precincts and so on. `attributed.md` ("Attributed list", renamed from "Attributed addresses" 2026-12-25; merged 2026-12-18 with the old
+  are /tools/precincts and so on. `street-index.md` ("Street index", elections only since 2027-01-01; was `attributed.md`, "Attributed list", whose address still redirects; merged 2026-12-18 with the old
   extract/street guide page, whose addresses forward here) is the one ask: site addresses with their precincts, from
   Elections (the election system's street guide) or from GIS (a precinct column on the address layer). It says what a
   lookup uses, never what it doesn't. Conventional subheads since 2026-12-29, when it no longer had to fit a
