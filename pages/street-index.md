@@ -23,7 +23,7 @@ A street index gives the county's own answer for each address.
 The Elections Office exports one report from its election system:
 
 - **DFM:** the "Street Extract" report, `SGMJ001`
-- **Any other system:** the report that lists each address or street range with its precinct
+- **DIMS:** the "Street Detail Full" report, `300.11`
 
 Some counties post this list as a free download, while others send it on request with no fee. Fortunately, some counties
 that treat this as a California Public Records Act (CPRA) request don't charge a fee, since it is an existing digital
