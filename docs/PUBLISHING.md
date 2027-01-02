@@ -3,6 +3,8 @@
 A push to `main` publishes the site, so `main` is always what's live. A change usually shows up within a minute or two, though a
 browser can keep an old copy for up to 10 minutes.
 
+Run every command here from the top of this repo.
+
 ## What's where
 
 | On the site | File |
@@ -23,18 +25,18 @@ The county pages at [/data/](https://usegis.org/data/) come from the [usegis/dat
 2. See it locally. Run `npm ci` once first:
 
    ```bash
-   cd ~/workspace/usegis.github.io && npm run build
+   npm run build
    ```
 
    ```bash
-   cd ~/workspace/usegis.github.io && python3 -m http.server 8000 -d _site
+   python3 -m http.server 8000 -d _site
    ```
 
    Then open `http://localhost:8000/tools/street-index.html`. Local addresses need the `.html`. Press Control-C to stop.
 3. Commit it:
 
    ```bash
-   cd ~/workspace/usegis.github.io && git commit -am "Street index: what changed"
+   git commit -am "Street index: what changed"
    ```
 
 4. Publish it, as below.
@@ -50,7 +52,7 @@ Reports arrive here as finished PDFs. Nothing in this repo makes them.
 4. Commit the PDF and the page together:
 
    ```bash
-   cd ~/workspace/usegis.github.io && git add reports pages/reports.md && git commit -m "Reports: what changed"
+   git add reports pages/reports.md && git commit -m "Reports: what changed"
    ```
 
 ## Publish
@@ -58,25 +60,25 @@ Reports arrive here as finished PDFs. Nothing in this repo makes them.
 See what's about to go live:
 
 ```bash
-cd ~/workspace/usegis.github.io && git fetch && git status -sb && git log --oneline origin/main..main
+git fetch && git status -sb && git log --oneline origin/main..main
 ```
 
 Then push:
 
 ```bash
-cd ~/workspace/usegis.github.io && git push origin main
+git push origin main
 ```
 
 Watch the Deploy to GitHub Pages run until it finishes:
 
 ```bash
-cd ~/workspace/usegis.github.io && gh run watch
+gh run watch
 ```
 
 To check that the live PDF is the one you just pushed (no output means they match):
 
 ```bash
-cd ~/workspace/usegis.github.io && curl -s https://usegis.org/reports/street-index-bill.pdf | cmp - reports/street-index-bill.pdf
+curl -s https://usegis.org/reports/street-index-bill.pdf | cmp - reports/street-index-bill.pdf
 ```
 
 ## If something goes wrong
@@ -86,5 +88,5 @@ cd ~/workspace/usegis.github.io && curl -s https://usegis.org/reports/street-ind
 - **The wrong thing went live:** undo it with a new commit, then push. Put the commit's own ID in place of `COMMIT`:
 
   ```bash
-  cd ~/workspace/usegis.github.io && git revert COMMIT
+  git revert COMMIT
   ```
