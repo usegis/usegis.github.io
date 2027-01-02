@@ -24,6 +24,7 @@ The Elections Office exports one report from its election system:
 
 - **DFM:** the "Street Extract" report, `SGMJ001`
 - **DIMS:** the "Street Detail Full" report, `300.11`
+- **ProVista:** each address with its precinct
 
 Some counties post this list as a free download, while others send it on request with no fee. Fortunately, some counties
 that treat this as a California Public Records Act (CPRA) request don't charge a fee, since it is an existing digital
