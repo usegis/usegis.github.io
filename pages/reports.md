@@ -4,5 +4,5 @@
 how each of California's 58 counties currently makes voting precinct and address data available. It's written for county
 supervisors and for Elections and GIS staff who want to see where their county stands.
 
-[Elections: master street index](street-index-bill.pdf) (PDF, one page), published January 1, 2027, is proposed legislation
+[Elections: master street index](street-index-bill.pdf) (PDF, one page), published January 2, 2027, is proposed legislation
 to make each county's master street index free to the public, upon request.
