@@ -51,8 +51,8 @@ Only the finished ranges are published, never the street extract a county sends.
 
 ## From an election system
 
-Election systems already keep street ranges, and can write them out as one small spreadsheet with nothing about voters
-in it. A county that shares this file gets a lookup that gives its own answer for every address. It's a CSV file with
+Election systems already keep street ranges, and can write them out as one small spreadsheet.
+A county that shares this file gets a lookup that gives its own answer for every address. It's a CSV file with
 eight columns, one row for each run of house numbers on one side of a street in one precinct:
 
 ```
